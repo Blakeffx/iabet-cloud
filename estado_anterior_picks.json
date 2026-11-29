@@ -2,6 +2,18 @@
   "401874994": {
     "partido": "Como vs Juventus",
     "liga": "Serie A Italia",
+    "dia_tag": "HOY · 14:45",
+    "mercado": "Menos de 10.5 Córners",
+    "cuota": 1.62,
+    "prob_real": 68.5,
+    "edge": 6.8,
+    "stake_pct": 3.54,
+    "tier_label": "💎 TIER S (Fija Blindada)",
+    "timestamp": "2026-11-29 09:42"
+  },
+  "401875019": {
+    "partido": "Cagliari vs AC Milan",
+    "liga": "Serie A Italia",
     "dia_tag": "MAÑANA · 14:45",
     "mercado": "Menos de 10.5 Córners",
     "cuota": 1.62,
@@ -9,42 +21,42 @@
     "edge": 6.8,
     "stake_pct": 3.54,
     "tier_label": "💎 TIER S (Fija Blindada)",
-    "timestamp": "2026-11-28 23:22"
+    "timestamp": "2026-11-29 09:42"
   },
   "401879228": {
     "partido": "Fulham vs AFC Bournemouth",
     "liga": "Premier League",
-    "dia_tag": "MAÑANA · 09:05",
+    "dia_tag": "HOY · 09:05",
     "mercado": "Más de 9.5 Córners",
     "cuota": 1.66,
     "prob_real": 66.5,
     "edge": 6.3,
     "stake_pct": 3.15,
     "tier_label": "💎 TIER S (Fija Blindada)",
-    "timestamp": "2026-11-28 23:22"
+    "timestamp": "2026-11-29 09:42"
   },
   "401884724": {
     "partido": "SC Freiburg vs RB Leipzig",
     "liga": "Bundesliga",
-    "dia_tag": "MAÑANA · 09:30",
+    "dia_tag": "HOY · 09:30",
     "mercado": "Más de 8.5 Tiros al Arco",
     "cuota": 1.68,
     "prob_real": 66.0,
     "edge": 6.5,
     "stake_pct": 3.2,
     "tier_label": "💎 TIER S (Fija Blindada)",
-    "timestamp": "2026-11-28 23:22"
+    "timestamp": "2026-11-29 09:42"
   },
   "401884725": {
     "partido": "TSG Hoffenheim vs FC Augsburg",
     "liga": "Bundesliga",
-    "dia_tag": "MAÑANA · 11:30",
+    "dia_tag": "HOY · 11:30",
     "mercado": "Más de 8.5 Tiros al Arco",
     "cuota": 1.68,
     "prob_real": 66.0,
     "edge": 6.5,
     "stake_pct": 3.2,
     "tier_label": "💎 TIER S (Fija Blindada)",
-    "timestamp": "2026-11-28 23:22"
+    "timestamp": "2026-11-29 09:42"
   }
 }

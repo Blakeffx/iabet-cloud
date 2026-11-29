@@ -8,6 +8,18 @@
   "racha": "1W 🔥",
   "historial": [
     {
+      "event_id": "401875019",
+      "fecha": "2026-11-29",
+      "partido": "Cagliari vs AC Milan",
+      "liga": "Serie A Italia",
+      "mercado": "Menos de 10.5 Córners",
+      "cuota": 1.62,
+      "stake": 3.54,
+      "estado": "PENDIENTE",
+      "resultado_final": "-",
+      "profit": 0.0
+    },
+    {
       "event_id": "401884725",
       "fecha": "2026-11-28",
       "partido": "TSG Hoffenheim vs FC Augsburg",
@@ -1117,20 +1129,6 @@
       "estado": "PENDIENTE",
       "marcador_final": "04/11 · 15:00",
       "profit": 0.0,
-      "version": "Pro2.6-Audited"
-    },
-    {
-      "event_id": "401915309",
-      "clave_partido": "villar_paris ",
-      "liga": "Champions League",
-      "partido": "Villarreal vs Paris Saint-Germain",
-      "mercado": "Empate no Válido (Visita) - Paris Saint-Germain",
-      "cuota": 1.46,
-      "stake": 4.5,
-      "tier": "TIER S",
-      "estado": "GANADO",
-      "marcador_final": "0-6 (Final)",
-      "profit": 2.07,
       "version": "Pro2.6-Audited"
     }
   ]
