@@ -8,6 +8,18 @@
   "racha": "3W 🔥",
   "historial": [
     {
+      "event_id": "401874984",
+      "fecha": "2026-12-03",
+      "partido": "Bologna vs AS Roma",
+      "liga": "Serie A Italia",
+      "mercado": "Menos de 10.5 Córners",
+      "cuota": 1.62,
+      "stake": 3.54,
+      "estado": "PENDIENTE",
+      "resultado_final": "-",
+      "profit": 0.0
+    },
+    {
       "event_id": "401875019",
       "fecha": "2026-11-29",
       "partido": "Cagliari vs AC Milan",
@@ -1115,20 +1127,6 @@
       "estado": "GANADO",
       "marcador_final": "2-4 (Final)",
       "profit": 2.02,
-      "version": "Pro2.6-Audited"
-    },
-    {
-      "event_id": "401915306",
-      "clave_partido": "rb lei_man ci",
-      "liga": "Champions League",
-      "partido": "RB Leipzig vs Manchester City",
-      "mercado": "Empate no Válido (Visita) - Manchester City",
-      "cuota": 1.45,
-      "stake": 4.5,
-      "tier": "TIER S",
-      "estado": "PENDIENTE",
-      "marcador_final": "04/11 · 15:00",
-      "profit": 0.0,
       "version": "Pro2.6-Audited"
     }
   ]
