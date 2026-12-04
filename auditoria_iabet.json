@@ -8,6 +8,42 @@
   "racha": "3W 🔥",
   "historial": [
     {
+      "event_id": "401884717",
+      "fecha": "2026-12-04",
+      "partido": "RB Leipzig vs Mainz",
+      "liga": "Bundesliga",
+      "mercado": "Más de 8.5 Tiros al Arco",
+      "cuota": 1.68,
+      "stake": 3.2,
+      "estado": "PENDIENTE",
+      "resultado_final": "-",
+      "profit": 0.0
+    },
+    {
+      "event_id": "401874788",
+      "fecha": "2026-12-04",
+      "partido": "Napoli vs Lecce",
+      "liga": "Serie A Italia",
+      "mercado": "Menos de 9.5 Tiros al Arco",
+      "cuota": 1.64,
+      "stake": 3.34,
+      "estado": "PENDIENTE",
+      "resultado_final": "-",
+      "profit": 0.0
+    },
+    {
+      "event_id": "401884716",
+      "fecha": "2026-12-04",
+      "partido": "Bayer Leverkusen vs Borussia Mönchengladbach",
+      "liga": "Bundesliga",
+      "mercado": "Menos de 10.5 Córners",
+      "cuota": 1.62,
+      "stake": 3.54,
+      "estado": "PENDIENTE",
+      "resultado_final": "-",
+      "profit": 0.0
+    },
+    {
       "event_id": "401874984",
       "fecha": "2026-12-03",
       "partido": "Bologna vs AS Roma",
@@ -1085,49 +1121,6 @@
       "profit": 1.43,
       "version": "Pro2.6-Audited",
       "resultado_final": "2-2"
-    },
-    {
-      "event_id": "401884754",
-      "clave_partido": "bayern_dortmu",
-      "liga": "Bundesliga",
-      "partido": "Bayern Munich vs Borussia Dortmund",
-      "mercado": "Ambos Equipos Anotan (Sí)",
-      "cuota": 1.6,
-      "stake": 2.5,
-      "tier": "TIER S",
-      "estado": "GANADO",
-      "marcador_final": "MAÑANA · 12:30",
-      "profit": 1.5,
-      "version": "Pro2.6-Audited",
-      "resultado_final": "2-2"
-    },
-    {
-      "event_id": "401841651",
-      "clave_partido": "lanus_gimnas",
-      "liga": "Liga Argentina",
-      "partido": "Lanús vs Gimnasia (Mendoza)",
-      "mercado": "Menos de 2.5 Goles (Under 2.5)",
-      "cuota": 1.73,
-      "stake": 2.5,
-      "tier": "TIER A",
-      "estado": "GANADO",
-      "marcador_final": "1-1 (Final)",
-      "profit": 1.82,
-      "version": "Pro2.6-Audited"
-    },
-    {
-      "event_id": "401874963",
-      "clave_partido": "sassuo_fioren",
-      "liga": "Serie A",
-      "partido": "Sassuolo vs Fiorentina",
-      "mercado": "Doble Oportunidad Fiorentina o Empate (X2)",
-      "cuota": 1.45,
-      "stake": 4.5,
-      "tier": "TIER S",
-      "estado": "GANADO",
-      "marcador_final": "2-4 (Final)",
-      "profit": 2.02,
-      "version": "Pro2.6-Audited"
     }
   ]
 }
