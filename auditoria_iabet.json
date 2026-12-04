@@ -1,10 +1,10 @@
 {
   "bankroll_inicial": 100.0,
-  "bankroll_actual": 139.24,
-  "ganados": 54,
+  "bankroll_actual": 133.9,
+  "ganados": 51,
   "perdidos": 21,
-  "win_rate": 72.0,
-  "roi": 13.7,
+  "win_rate": 70.8,
+  "roi": 12.2,
   "racha": "3W 🔥",
   "historial": [
     {
