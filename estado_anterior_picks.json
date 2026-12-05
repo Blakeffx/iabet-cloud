@@ -9,19 +9,7 @@
     "edge": 6.8,
     "stake_pct": 3.54,
     "tier_label": "💎 TIER S (Fija Blindada)",
-    "timestamp": "2026-12-05 04:55"
-  },
-  "401884716": {
-    "partido": "Bayer Leverkusen vs Borussia Mönchengladbach",
-    "liga": "Bundesliga",
-    "dia_tag": "HOY · 09:30",
-    "mercado": "Menos de 10.5 Córners",
-    "cuota": 1.62,
-    "prob_real": 68.5,
-    "edge": 6.8,
-    "stake_pct": 3.54,
-    "tier_label": "💎 TIER S (Fija Blindada)",
-    "timestamp": "2026-12-05 04:55"
+    "timestamp": "2026-12-05 13:31"
   },
   "401882782": {
     "partido": "Getafe vs Valencia",
@@ -33,7 +21,7 @@
     "edge": 6.5,
     "stake_pct": 3.34,
     "tier_label": "💎 TIER S (Fija Blindada)",
-    "timestamp": "2026-12-05 04:55"
+    "timestamp": "2026-12-05 13:31"
   },
   "401874788": {
     "partido": "Napoli vs Lecce",
@@ -45,7 +33,7 @@
     "edge": 6.5,
     "stake_pct": 3.34,
     "tier_label": "💎 TIER S (Fija Blindada)",
-    "timestamp": "2026-12-05 04:55"
+    "timestamp": "2026-12-05 13:31"
   },
   "401874995": {
     "partido": "AC Milan vs Parma",
@@ -57,18 +45,6 @@
     "edge": 6.5,
     "stake_pct": 3.34,
     "tier_label": "💎 TIER S (Fija Blindada)",
-    "timestamp": "2026-12-05 04:55"
-  },
-  "401884717": {
-    "partido": "RB Leipzig vs Mainz",
-    "liga": "Bundesliga",
-    "dia_tag": "HOY · 09:30",
-    "mercado": "Más de 8.5 Tiros al Arco",
-    "cuota": 1.68,
-    "prob_real": 66.0,
-    "edge": 6.5,
-    "stake_pct": 3.2,
-    "tier_label": "💎 TIER S (Fija Blindada)",
-    "timestamp": "2026-12-05 04:55"
+    "timestamp": "2026-12-05 13:31"
   }
 }
