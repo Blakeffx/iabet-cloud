@@ -8,6 +8,42 @@
   "racha": "Activa",
   "historial": [
     {
+      "event_id": "401874995",
+      "fecha": "2026-12-05",
+      "partido": "AC Milan vs Parma",
+      "liga": "Serie A Italia",
+      "mercado": "Menos de 9.5 Tiros al Arco",
+      "cuota": 1.64,
+      "stake": 3.34,
+      "estado": "PENDIENTE",
+      "resultado_final": "-",
+      "profit": 0.0
+    },
+    {
+      "event_id": "401882782",
+      "fecha": "2026-12-05",
+      "partido": "Getafe vs Valencia",
+      "liga": "LaLiga España",
+      "mercado": "Menos de 9.5 Tiros al Arco",
+      "cuota": 1.64,
+      "stake": 3.34,
+      "estado": "PENDIENTE",
+      "resultado_final": "-",
+      "profit": 0.0
+    },
+    {
+      "event_id": "401875017",
+      "fecha": "2026-12-05",
+      "partido": "Genoa vs Torino",
+      "liga": "Serie A Italia",
+      "mercado": "Menos de 10.5 Córners",
+      "cuota": 1.62,
+      "stake": 3.54,
+      "estado": "PENDIENTE",
+      "resultado_final": "-",
+      "profit": 0.0
+    },
+    {
       "event_id": "401884717",
       "fecha": "2026-12-04",
       "partido": "RB Leipzig vs Mainz",
@@ -1078,49 +1114,6 @@
       "marcador_final": "2-0 (Final · 7 Córners)",
       "profit": 2.34,
       "version": "Pro2.6-Audited"
-    },
-    {
-      "event_id": "401876911",
-      "clave_partido": "cruz a_leon",
-      "liga": "Liga MX",
-      "partido": "Cruz Azul vs León",
-      "mercado": "Empate no Válido (Local) - Cruz Azul",
-      "cuota": 1.47,
-      "stake": 2.5,
-      "tier": "TIER S",
-      "estado": "GANADO",
-      "marcador_final": "2-1 (Final)",
-      "profit": 1.17,
-      "version": "Pro2.6-Audited"
-    },
-    {
-      "event_id": "401876912",
-      "clave_partido": "santos_necaxa",
-      "liga": "Liga MX",
-      "partido": "Santos vs Necaxa",
-      "mercado": "Empate no Válido (Local) - Santos",
-      "cuota": 1.6,
-      "stake": 4.5,
-      "tier": "TIER S",
-      "estado": "GANADO",
-      "marcador_final": "1-0 (Final)",
-      "profit": 2.7,
-      "version": "Pro2.6-Audited"
-    },
-    {
-      "event_id": "401876913",
-      "clave_partido": "americ_toluca",
-      "liga": "Liga MX",
-      "partido": "América vs Toluca",
-      "mercado": "Ambos Equipos Anotan (Sí)",
-      "cuota": 1.57,
-      "stake": 2.5,
-      "tier": "TIER S",
-      "estado": "GANADO",
-      "marcador_final": "MAÑANA · 22:10",
-      "profit": 1.43,
-      "version": "Pro2.6-Audited",
-      "resultado_final": "2-2"
     }
   ]
 }
