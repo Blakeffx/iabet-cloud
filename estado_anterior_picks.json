@@ -2,37 +2,37 @@
   "401875017": {
     "partido": "Genoa vs Torino",
     "liga": "Serie A Italia",
-    "dia_tag": "MAÑANA · 06:30",
+    "dia_tag": "HOY · 06:30",
     "mercado": "Menos de 10.5 Córners",
     "cuota": 1.62,
     "prob_real": 68.5,
     "edge": 6.8,
     "stake_pct": 3.54,
     "tier_label": "💎 TIER S (Fija Blindada)",
-    "timestamp": "2026-12-05 20:20"
+    "timestamp": "2026-12-06 04:37"
   },
   "401882782": {
     "partido": "Getafe vs Valencia",
     "liga": "LaLiga España",
-    "dia_tag": "MAÑANA · 12:30",
+    "dia_tag": "HOY · 12:30",
     "mercado": "Menos de 9.5 Tiros al Arco",
     "cuota": 1.64,
     "prob_real": 67.5,
     "edge": 6.5,
     "stake_pct": 3.34,
     "tier_label": "💎 TIER S (Fija Blindada)",
-    "timestamp": "2026-12-05 20:20"
+    "timestamp": "2026-12-06 04:37"
   },
   "401874995": {
     "partido": "AC Milan vs Parma",
     "liga": "Serie A Italia",
-    "dia_tag": "MAÑANA · 14:45",
+    "dia_tag": "HOY · 14:45",
     "mercado": "Menos de 9.5 Tiros al Arco",
     "cuota": 1.64,
     "prob_real": 67.5,
     "edge": 6.5,
     "stake_pct": 3.34,
     "tier_label": "💎 TIER S (Fija Blindada)",
-    "timestamp": "2026-12-05 20:20"
+    "timestamp": "2026-12-06 04:37"
   }
 }
