@@ -9,7 +9,7 @@
     "edge": 6.8,
     "stake_pct": 3.54,
     "tier_label": "💎 TIER S (Fija Blindada)",
-    "timestamp": "2026-12-05 13:31"
+    "timestamp": "2026-12-05 20:20"
   },
   "401882782": {
     "partido": "Getafe vs Valencia",
@@ -21,19 +21,7 @@
     "edge": 6.5,
     "stake_pct": 3.34,
     "tier_label": "💎 TIER S (Fija Blindada)",
-    "timestamp": "2026-12-05 13:31"
-  },
-  "401874788": {
-    "partido": "Napoli vs Lecce",
-    "liga": "Serie A Italia",
-    "dia_tag": "HOY · 14:45",
-    "mercado": "Menos de 9.5 Tiros al Arco",
-    "cuota": 1.64,
-    "prob_real": 67.5,
-    "edge": 6.5,
-    "stake_pct": 3.34,
-    "tier_label": "💎 TIER S (Fija Blindada)",
-    "timestamp": "2026-12-05 13:31"
+    "timestamp": "2026-12-05 20:20"
   },
   "401874995": {
     "partido": "AC Milan vs Parma",
@@ -45,6 +33,6 @@
     "edge": 6.5,
     "stake_pct": 3.34,
     "tier_label": "💎 TIER S (Fija Blindada)",
-    "timestamp": "2026-12-05 13:31"
+    "timestamp": "2026-12-05 20:20"
   }
 }
