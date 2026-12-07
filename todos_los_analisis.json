@@ -1,209 +1,5 @@
 [
   {
-    "event_id": "401882782",
-    "partido": "Getafe vs Valencia",
-    "liga": "LaLiga España",
-    "dia_tag": "HOY · 12:30",
-    "lam_l": 1.15,
-    "lam_v": 1.04,
-    "casa_ref": "Consenso B2B / ESPN",
-    "mercados": [
-      {
-        "nombre": "Gana Local (1)",
-        "cat": "1X2",
-        "prob": 38.1,
-        "justa": 2.63,
-        "cuota_ref": 2.5
-      },
-      {
-        "nombre": "Gana Visita (2)",
-        "cat": "1X2",
-        "prob": 32.8,
-        "justa": 3.05,
-        "cuota_ref": 2.9
-      },
-      {
-        "nombre": "Local o Empate (1X)",
-        "cat": "DOBLE OPORTUNIDAD",
-        "prob": 67.2,
-        "justa": 1.49,
-        "cuota_ref": 1.41
-      },
-      {
-        "nombre": "Visita o Empate (X2)",
-        "cat": "DOBLE OPORTUNIDAD",
-        "prob": 61.9,
-        "justa": 1.61,
-        "cuota_ref": 1.53
-      },
-      {
-        "nombre": "Más de 1.5 Goles (Over 1.5)",
-        "cat": "GOLES",
-        "prob": 64.4,
-        "justa": 1.55,
-        "cuota_ref": 1.49
-      },
-      {
-        "nombre": "Más de 2.5 Goles (Over 2.5)",
-        "cat": "GOLES",
-        "prob": 37.6,
-        "justa": 2.66,
-        "cuota_ref": 2.54
-      },
-      {
-        "nombre": "Menos de 2.5 Goles (Under 2.5)",
-        "cat": "GOLES",
-        "prob": 62.4,
-        "justa": 1.6,
-        "cuota_ref": 1.53
-      },
-      {
-        "nombre": "Menos de 3.5 Goles (Under 3.5)",
-        "cat": "GOLES",
-        "prob": 82.0,
-        "justa": 1.22,
-        "cuota_ref": 1.17
-      },
-      {
-        "nombre": "Ambos Equipos Anotan (Sí)",
-        "cat": "BTTS",
-        "prob": 44.3,
-        "justa": 2.26,
-        "cuota_ref": 2.33
-      },
-      {
-        "nombre": "Menos de 10.5 Córners (Media: 9.3)",
-        "cat": "CORNERS",
-        "prob": 55.0,
-        "justa": 1.82,
-        "cuota_ref": 1.62
-      },
-      {
-        "nombre": "Más de 9.5 Córners (Media: 9.3)",
-        "cat": "CORNERS",
-        "prob": 40.0,
-        "justa": 2.5,
-        "cuota_ref": 1.66
-      },
-      {
-        "nombre": "Menos de 9.5 Tiros al Arco (Media: 6.8)",
-        "cat": "TIROS AL ARCO",
-        "prob": 67.5,
-        "justa": 1.48,
-        "cuota_ref": 1.64
-      },
-      {
-        "nombre": "Más de 8.5 Tiros al Arco (Media: 6.8)",
-        "cat": "TIROS AL ARCO",
-        "prob": 42.0,
-        "justa": 2.38,
-        "cuota_ref": 1.68
-      }
-    ]
-  },
-  {
-    "event_id": "401882784",
-    "partido": "Atlético Madrid vs Real Betis",
-    "liga": "LaLiga España",
-    "dia_tag": "HOY · 15:00",
-    "lam_l": 1.42,
-    "lam_v": 1.35,
-    "casa_ref": "Consenso B2B / ESPN",
-    "mercados": [
-      {
-        "nombre": "Gana Local (1)",
-        "cat": "1X2",
-        "prob": 38.7,
-        "justa": 2.58,
-        "cuota_ref": 2.46
-      },
-      {
-        "nombre": "Gana Visita (2)",
-        "cat": "1X2",
-        "prob": 35.9,
-        "justa": 2.79,
-        "cuota_ref": 2.65
-      },
-      {
-        "nombre": "Local o Empate (1X)",
-        "cat": "DOBLE OPORTUNIDAD",
-        "prob": 64.1,
-        "justa": 1.56,
-        "cuota_ref": 1.48
-      },
-      {
-        "nombre": "Visita o Empate (X2)",
-        "cat": "DOBLE OPORTUNIDAD",
-        "prob": 61.3,
-        "justa": 1.63,
-        "cuota_ref": 1.55
-      },
-      {
-        "nombre": "Más de 1.5 Goles (Over 1.5)",
-        "cat": "GOLES",
-        "prob": 76.4,
-        "justa": 1.31,
-        "cuota_ref": 1.26
-      },
-      {
-        "nombre": "Más de 2.5 Goles (Over 2.5)",
-        "cat": "GOLES",
-        "prob": 52.4,
-        "justa": 1.91,
-        "cuota_ref": 1.82
-      },
-      {
-        "nombre": "Menos de 2.5 Goles (Under 2.5)",
-        "cat": "GOLES",
-        "prob": 47.6,
-        "justa": 2.1,
-        "cuota_ref": 2.0
-      },
-      {
-        "nombre": "Menos de 3.5 Goles (Under 3.5)",
-        "cat": "GOLES",
-        "prob": 69.8,
-        "justa": 1.43,
-        "cuota_ref": 1.38
-      },
-      {
-        "nombre": "Ambos Equipos Anotan (Sí)",
-        "cat": "BTTS",
-        "prob": 56.3,
-        "justa": 1.78,
-        "cuota_ref": 1.83
-      },
-      {
-        "nombre": "Menos de 10.5 Córners (Media: 9.9)",
-        "cat": "CORNERS",
-        "prob": 55.0,
-        "justa": 1.82,
-        "cuota_ref": 1.62
-      },
-      {
-        "nombre": "Más de 9.5 Córners (Media: 9.9)",
-        "cat": "CORNERS",
-        "prob": 54.0,
-        "justa": 1.85,
-        "cuota_ref": 1.66
-      },
-      {
-        "nombre": "Menos de 9.5 Tiros al Arco (Media: 9.3)",
-        "cat": "TIROS AL ARCO",
-        "prob": 42.0,
-        "justa": 2.38,
-        "cuota_ref": 1.64
-      },
-      {
-        "nombre": "Más de 8.5 Tiros al Arco (Media: 9.3)",
-        "cat": "TIROS AL ARCO",
-        "prob": 55.0,
-        "justa": 1.82,
-        "cuota_ref": 1.68
-      }
-    ]
-  },
-  {
     "event_id": "401882778",
     "partido": "Sevilla vs Málaga",
     "liga": "LaLiga España",
@@ -222,16 +18,16 @@
       {
         "nombre": "Gana Visita (2)",
         "cat": "1X2",
-        "prob": 37.0,
+        "prob": 37.1,
         "justa": 2.7,
         "cuota_ref": 2.57
       },
       {
         "nombre": "Local o Empate (1X)",
         "cat": "DOBLE OPORTUNIDAD",
-        "prob": 63.0,
+        "prob": 62.9,
         "justa": 1.59,
-        "cuota_ref": 1.5
+        "cuota_ref": 1.51
       },
       {
         "nombre": "Visita o Empate (X2)",
@@ -243,241 +39,37 @@
       {
         "nombre": "Más de 1.5 Goles (Over 1.5)",
         "cat": "GOLES",
-        "prob": 74.4,
-        "justa": 1.34,
+        "prob": 74.3,
+        "justa": 1.35,
         "cuota_ref": 1.29
       },
       {
         "nombre": "Más de 2.5 Goles (Over 2.5)",
         "cat": "GOLES",
-        "prob": 49.5,
+        "prob": 49.6,
         "justa": 2.02,
         "cuota_ref": 1.92
       },
       {
         "nombre": "Menos de 2.5 Goles (Under 2.5)",
         "cat": "GOLES",
-        "prob": 50.5,
+        "prob": 50.4,
         "justa": 1.98,
         "cuota_ref": 1.89
       },
       {
         "nombre": "Menos de 3.5 Goles (Under 3.5)",
         "cat": "GOLES",
-        "prob": 72.3,
+        "prob": 72.4,
         "justa": 1.38,
         "cuota_ref": 1.33
       },
       {
         "nombre": "Ambos Equipos Anotan (Sí)",
         "cat": "BTTS",
-        "prob": 54.1,
-        "justa": 1.85,
-        "cuota_ref": 1.91
-      }
-    ]
-  },
-  {
-    "event_id": "401875006",
-    "partido": "Juventus vs Udinese",
-    "liga": "Serie A Italia",
-    "dia_tag": "HOY · 12:00",
-    "lam_l": 1.5,
-    "lam_v": 1.07,
-    "casa_ref": "Consenso B2B / ESPN",
-    "mercados": [
-      {
-        "nombre": "Gana Local (1)",
-        "cat": "1X2",
-        "prob": 47.1,
-        "justa": 2.12,
-        "cuota_ref": 2.02
-      },
-      {
-        "nombre": "Gana Visita (2)",
-        "cat": "1X2",
-        "prob": 27.0,
-        "justa": 3.7,
-        "cuota_ref": 3.52
-      },
-      {
-        "nombre": "Local o Empate (1X)",
-        "cat": "DOBLE OPORTUNIDAD",
-        "prob": 73.0,
-        "justa": 1.37,
-        "cuota_ref": 1.3
-      },
-      {
-        "nombre": "Visita o Empate (X2)",
-        "cat": "DOBLE OPORTUNIDAD",
-        "prob": 52.9,
-        "justa": 1.89,
-        "cuota_ref": 1.79
-      },
-      {
-        "nombre": "Más de 1.5 Goles (Over 1.5)",
-        "cat": "GOLES",
-        "prob": 72.5,
-        "justa": 1.38,
-        "cuota_ref": 1.33
-      },
-      {
-        "nombre": "Más de 2.5 Goles (Over 2.5)",
-        "cat": "GOLES",
-        "prob": 47.2,
-        "justa": 2.12,
-        "cuota_ref": 2.02
-      },
-      {
-        "nombre": "Menos de 2.5 Goles (Under 2.5)",
-        "cat": "GOLES",
-        "prob": 52.8,
-        "justa": 1.9,
-        "cuota_ref": 1.81
-      },
-      {
-        "nombre": "Menos de 3.5 Goles (Under 3.5)",
-        "cat": "GOLES",
-        "prob": 74.3,
-        "justa": 1.35,
-        "cuota_ref": 1.29
-      },
-      {
-        "nombre": "Ambos Equipos Anotan (Sí)",
-        "cat": "BTTS",
-        "prob": 50.9,
-        "justa": 1.96,
-        "cuota_ref": 2.02
-      },
-      {
-        "nombre": "Menos de 10.5 Córners (Media: 9.4)",
-        "cat": "CORNERS",
-        "prob": 55.0,
-        "justa": 1.82,
-        "cuota_ref": 1.62
-      },
-      {
-        "nombre": "Más de 9.5 Córners (Media: 9.4)",
-        "cat": "CORNERS",
-        "prob": 40.0,
-        "justa": 2.5,
-        "cuota_ref": 1.66
-      },
-      {
-        "nombre": "Menos de 9.5 Tiros al Arco (Media: 8.6)",
-        "cat": "TIROS AL ARCO",
         "prob": 54.0,
         "justa": 1.85,
-        "cuota_ref": 1.64
-      },
-      {
-        "nombre": "Más de 8.5 Tiros al Arco (Media: 8.6)",
-        "cat": "TIROS AL ARCO",
-        "prob": 55.0,
-        "justa": 1.82,
-        "cuota_ref": 1.68
-      }
-    ]
-  },
-  {
-    "event_id": "401874995",
-    "partido": "AC Milan vs Parma",
-    "liga": "Serie A Italia",
-    "dia_tag": "HOY · 14:45",
-    "lam_l": 1.31,
-    "lam_v": 0.88,
-    "casa_ref": "Consenso B2B / ESPN",
-    "mercados": [
-      {
-        "nombre": "Gana Local (1)",
-        "cat": "1X2",
-        "prob": 46.6,
-        "justa": 2.15,
-        "cuota_ref": 2.04
-      },
-      {
-        "nombre": "Gana Visita (2)",
-        "cat": "1X2",
-        "prob": 25.1,
-        "justa": 3.99,
-        "cuota_ref": 3.8
-      },
-      {
-        "nombre": "Local o Empate (1X)",
-        "cat": "DOBLE OPORTUNIDAD",
-        "prob": 74.9,
-        "justa": 1.33,
-        "cuota_ref": 1.27
-      },
-      {
-        "nombre": "Visita o Empate (X2)",
-        "cat": "DOBLE OPORTUNIDAD",
-        "prob": 53.4,
-        "justa": 1.87,
-        "cuota_ref": 1.77
-      },
-      {
-        "nombre": "Más de 1.5 Goles (Over 1.5)",
-        "cat": "GOLES",
-        "prob": 64.3,
-        "justa": 1.56,
-        "cuota_ref": 1.5
-      },
-      {
-        "nombre": "Más de 2.5 Goles (Over 2.5)",
-        "cat": "GOLES",
-        "prob": 37.4,
-        "justa": 2.67,
-        "cuota_ref": 2.55
-      },
-      {
-        "nombre": "Menos de 2.5 Goles (Under 2.5)",
-        "cat": "GOLES",
-        "prob": 62.6,
-        "justa": 1.6,
-        "cuota_ref": 1.52
-      },
-      {
-        "nombre": "Menos de 3.5 Goles (Under 3.5)",
-        "cat": "GOLES",
-        "prob": 82.2,
-        "justa": 1.22,
-        "cuota_ref": 1.17
-      },
-      {
-        "nombre": "Ambos Equipos Anotan (Sí)",
-        "cat": "BTTS",
-        "prob": 42.7,
-        "justa": 2.34,
-        "cuota_ref": 2.42
-      },
-      {
-        "nombre": "Menos de 10.5 Córners (Media: 8.8)",
-        "cat": "CORNERS",
-        "prob": 68.5,
-        "justa": 1.46,
-        "cuota_ref": 1.62
-      },
-      {
-        "nombre": "Más de 9.5 Córners (Media: 8.8)",
-        "cat": "CORNERS",
-        "prob": 40.0,
-        "justa": 2.5,
-        "cuota_ref": 1.66
-      },
-      {
-        "nombre": "Menos de 9.5 Tiros al Arco (Media: 7.3)",
-        "cat": "TIROS AL ARCO",
-        "prob": 67.5,
-        "justa": 1.48,
-        "cuota_ref": 1.64
-      },
-      {
-        "nombre": "Más de 8.5 Tiros al Arco (Media: 7.3)",
-        "cat": "TIROS AL ARCO",
-        "prob": 42.0,
-        "justa": 2.38,
-        "cuota_ref": 1.68
+        "cuota_ref": 1.91
       }
     ]
   },
@@ -493,7 +85,7 @@
       {
         "nombre": "Gana Local (1)",
         "cat": "1X2",
-        "prob": 47.4,
+        "prob": 47.3,
         "justa": 2.11,
         "cuota_ref": 2.01
       },
@@ -514,7 +106,7 @@
       {
         "nombre": "Visita o Empate (X2)",
         "cat": "DOBLE OPORTUNIDAD",
-        "prob": 52.6,
+        "prob": 52.7,
         "justa": 1.9,
         "cuota_ref": 1.8
       },
@@ -542,14 +134,14 @@
       {
         "nombre": "Menos de 3.5 Goles (Under 3.5)",
         "cat": "GOLES",
-        "prob": 72.6,
+        "prob": 72.5,
         "justa": 1.38,
-        "cuota_ref": 1.32
+        "cuota_ref": 1.33
       },
       {
         "nombre": "Ambos Equipos Anotan (Sí)",
         "cat": "BTTS",
-        "prob": 52.5,
+        "prob": 52.6,
         "justa": 1.9,
         "cuota_ref": 1.96
       }
@@ -567,7 +159,7 @@
       {
         "nombre": "Gana Local (1)",
         "cat": "1X2",
-        "prob": 44.6,
+        "prob": 44.7,
         "justa": 2.24,
         "cuota_ref": 2.13
       },
@@ -588,14 +180,14 @@
       {
         "nombre": "Visita o Empate (X2)",
         "cat": "DOBLE OPORTUNIDAD",
-        "prob": 55.4,
+        "prob": 55.3,
         "justa": 1.81,
         "cuota_ref": 1.71
       },
       {
         "nombre": "Más de 1.5 Goles (Over 1.5)",
         "cat": "GOLES",
-        "prob": 68.9,
+        "prob": 68.8,
         "justa": 1.45,
         "cuota_ref": 1.4
       },
@@ -610,13 +202,13 @@
         "nombre": "Menos de 2.5 Goles (Under 2.5)",
         "cat": "GOLES",
         "prob": 57.3,
-        "justa": 1.75,
+        "justa": 1.74,
         "cuota_ref": 1.66
       },
       {
         "nombre": "Menos de 3.5 Goles (Under 3.5)",
         "cat": "GOLES",
-        "prob": 78.1,
+        "prob": 78.2,
         "justa": 1.28,
         "cuota_ref": 1.23
       },
@@ -658,182 +250,6 @@
     ]
   },
   {
-    "event_id": "401884710",
-    "partido": "SV Elversberg vs VfB Stuttgart",
-    "liga": "Bundesliga",
-    "dia_tag": "HOY · 11:30",
-    "lam_l": 1.51,
-    "lam_v": 1.65,
-    "casa_ref": "Consenso B2B / ESPN",
-    "mercados": [
-      {
-        "nombre": "Gana Local (1)",
-        "cat": "1X2",
-        "prob": 35.2,
-        "justa": 2.84,
-        "cuota_ref": 2.7
-      },
-      {
-        "nombre": "Gana Visita (2)",
-        "cat": "1X2",
-        "prob": 41.3,
-        "justa": 2.42,
-        "cuota_ref": 2.31
-      },
-      {
-        "nombre": "Local o Empate (1X)",
-        "cat": "DOBLE OPORTUNIDAD",
-        "prob": 58.7,
-        "justa": 1.7,
-        "cuota_ref": 1.61
-      },
-      {
-        "nombre": "Visita o Empate (X2)",
-        "cat": "DOBLE OPORTUNIDAD",
-        "prob": 64.8,
-        "justa": 1.54,
-        "cuota_ref": 1.47
-      },
-      {
-        "nombre": "Más de 1.5 Goles (Over 1.5)",
-        "cat": "GOLES",
-        "prob": 82.5,
-        "justa": 1.21,
-        "cuota_ref": 1.17
-      },
-      {
-        "nombre": "Más de 2.5 Goles (Over 2.5)",
-        "cat": "GOLES",
-        "prob": 61.3,
-        "justa": 1.63,
-        "cuota_ref": 1.55
-      },
-      {
-        "nombre": "Menos de 2.5 Goles (Under 2.5)",
-        "cat": "GOLES",
-        "prob": 38.7,
-        "justa": 2.59,
-        "cuota_ref": 2.46
-      },
-      {
-        "nombre": "Menos de 3.5 Goles (Under 3.5)",
-        "cat": "GOLES",
-        "prob": 61.0,
-        "justa": 1.64,
-        "cuota_ref": 1.58
-      },
-      {
-        "nombre": "Ambos Equipos Anotan (Sí)",
-        "cat": "BTTS",
-        "prob": 63.1,
-        "justa": 1.59,
-        "cuota_ref": 1.63
-      }
-    ]
-  },
-  {
-    "event_id": "401876383",
-    "partido": "Marseille vs Nice",
-    "liga": "Ligue 1 Francia",
-    "dia_tag": "HOY · 14:45",
-    "lam_l": 1.66,
-    "lam_v": 1.16,
-    "casa_ref": "Consenso B2B / ESPN",
-    "mercados": [
-      {
-        "nombre": "Gana Local (1)",
-        "cat": "1X2",
-        "prob": 48.9,
-        "justa": 2.05,
-        "cuota_ref": 1.95
-      },
-      {
-        "nombre": "Gana Visita (2)",
-        "cat": "1X2",
-        "prob": 26.8,
-        "justa": 3.73,
-        "cuota_ref": 3.55
-      },
-      {
-        "nombre": "Local o Empate (1X)",
-        "cat": "DOBLE OPORTUNIDAD",
-        "prob": 73.2,
-        "justa": 1.37,
-        "cuota_ref": 1.3
-      },
-      {
-        "nombre": "Visita o Empate (X2)",
-        "cat": "DOBLE OPORTUNIDAD",
-        "prob": 51.1,
-        "justa": 1.96,
-        "cuota_ref": 1.85
-      },
-      {
-        "nombre": "Más de 1.5 Goles (Over 1.5)",
-        "cat": "GOLES",
-        "prob": 77.3,
-        "justa": 1.29,
-        "cuota_ref": 1.24
-      },
-      {
-        "nombre": "Más de 2.5 Goles (Over 2.5)",
-        "cat": "GOLES",
-        "prob": 53.6,
-        "justa": 1.87,
-        "cuota_ref": 1.78
-      },
-      {
-        "nombre": "Menos de 2.5 Goles (Under 2.5)",
-        "cat": "GOLES",
-        "prob": 46.4,
-        "justa": 2.15,
-        "cuota_ref": 2.05
-      },
-      {
-        "nombre": "Menos de 3.5 Goles (Under 3.5)",
-        "cat": "GOLES",
-        "prob": 68.7,
-        "justa": 1.46,
-        "cuota_ref": 1.4
-      },
-      {
-        "nombre": "Ambos Equipos Anotan (Sí)",
-        "cat": "BTTS",
-        "prob": 55.7,
-        "justa": 1.8,
-        "cuota_ref": 1.85
-      },
-      {
-        "nombre": "Menos de 10.5 Córners (Media: 9.6)",
-        "cat": "CORNERS",
-        "prob": 55.0,
-        "justa": 1.82,
-        "cuota_ref": 1.62
-      },
-      {
-        "nombre": "Más de 9.5 Córners (Media: 9.6)",
-        "cat": "CORNERS",
-        "prob": 40.0,
-        "justa": 2.5,
-        "cuota_ref": 1.66
-      },
-      {
-        "nombre": "Menos de 9.5 Tiros al Arco (Media: 9.1)",
-        "cat": "TIROS AL ARCO",
-        "prob": 42.0,
-        "justa": 2.38,
-        "cuota_ref": 1.64
-      },
-      {
-        "nombre": "Más de 8.5 Tiros al Arco (Media: 9.1)",
-        "cat": "TIROS AL ARCO",
-        "prob": 55.0,
-        "justa": 1.82,
-        "cuota_ref": 1.68
-      }
-    ]
-  },
-  {
     "event_id": "401931987",
     "partido": "Guadalajara vs Monterrey",
     "liga": "Liga MX",
@@ -847,14 +263,14 @@
         "cat": "1X2",
         "prob": 45.9,
         "justa": 2.18,
-        "cuota_ref": 2.07
+        "cuota_ref": 2.08
       },
       {
         "nombre": "Gana Visita (2)",
         "cat": "1X2",
         "prob": 28.7,
         "justa": 3.48,
-        "cuota_ref": 3.31
+        "cuota_ref": 3.32
       },
       {
         "nombre": "Local o Empate (1X)",
@@ -873,35 +289,35 @@
       {
         "nombre": "Más de 1.5 Goles (Over 1.5)",
         "cat": "GOLES",
-        "prob": 74.9,
+        "prob": 74.8,
         "justa": 1.34,
-        "cuota_ref": 1.28
+        "cuota_ref": 1.29
       },
       {
         "nombre": "Más de 2.5 Goles (Over 2.5)",
         "cat": "GOLES",
-        "prob": 50.3,
+        "prob": 50.2,
         "justa": 1.99,
-        "cuota_ref": 1.89
+        "cuota_ref": 1.9
       },
       {
         "nombre": "Menos de 2.5 Goles (Under 2.5)",
         "cat": "GOLES",
-        "prob": 49.7,
+        "prob": 49.8,
         "justa": 2.01,
-        "cuota_ref": 1.92
+        "cuota_ref": 1.91
       },
       {
         "nombre": "Menos de 3.5 Goles (Under 3.5)",
         "cat": "GOLES",
-        "prob": 71.7,
+        "prob": 71.8,
         "justa": 1.39,
         "cuota_ref": 1.34
       },
       {
         "nombre": "Ambos Equipos Anotan (Sí)",
         "cat": "BTTS",
-        "prob": 53.7,
+        "prob": 53.6,
         "justa": 1.86,
         "cuota_ref": 1.92
       }
