@@ -8,6 +8,18 @@
   "racha": "5W 🔥",
   "historial": [
     {
+      "event_id": "401915371",
+      "fecha": "2026-12-07",
+      "partido": "Manchester United vs RB Leipzig",
+      "liga": "Champions League",
+      "mercado": "Más de 8.5 Tiros al Arco",
+      "cuota": 1.68,
+      "stake": 3.2,
+      "estado": "PENDIENTE",
+      "resultado_final": "-",
+      "profit": 0.0
+    },
+    {
       "event_id": "401874995",
       "fecha": "2026-12-05",
       "partido": "AC Milan vs Parma",
@@ -1100,20 +1112,6 @@
       "profit": 2.34,
       "version": "Pro2.6-Audited",
       "resultado_final": "2-1"
-    },
-    {
-      "event_id": "401876417",
-      "clave_partido": "marsei_toulou",
-      "liga": "Ligue 1",
-      "partido": "Marseille vs Toulouse",
-      "mercado": "Menos de 11.5 Córners Totales",
-      "cuota": 1.52,
-      "stake": 4.5,
-      "tier": "TIER S",
-      "estado": "GANADO",
-      "marcador_final": "2-0 (Final · 7 Córners)",
-      "profit": 2.34,
-      "version": "Pro2.6-Audited"
     }
   ]
 }
