@@ -1,14 +1,38 @@
 {
+  "401915283": {
+    "partido": "Real Betis vs Como",
+    "liga": "Champions League",
+    "dia_tag": "MAÑANA · 12:45",
+    "mercado": "Menos de 10.5 Córners",
+    "cuota": 1.62,
+    "prob_real": 68.5,
+    "edge": 6.8,
+    "stake_pct": 3.54,
+    "tier_label": "💎 TIER S (Fija Blindada)",
+    "timestamp": "2026-12-08 07:32"
+  },
+  "401915368": {
+    "partido": "Borussia Dortmund vs Internazionale",
+    "liga": "Champions League",
+    "dia_tag": "MAÑANA · 15:00",
+    "mercado": "Ambos Equipos Anotan (Sí)",
+    "cuota": 1.53,
+    "prob_real": 67.6,
+    "edge": 2.2,
+    "stake_pct": 3.0,
+    "tier_label": "💎 TIER S (Fija Blindada)",
+    "timestamp": "2026-12-08 07:32"
+  },
   "401915371": {
     "partido": "Manchester United vs RB Leipzig",
     "liga": "Champions League",
-    "dia_tag": "MAÑANA · 15:00",
+    "dia_tag": "HOY · 15:00",
     "mercado": "Más de 8.5 Tiros al Arco",
     "cuota": 1.68,
     "prob_real": 66.0,
     "edge": 6.5,
     "stake_pct": 3.2,
     "tier_label": "💎 TIER S (Fija Blindada)",
-    "timestamp": "2026-12-07 19:55"
+    "timestamp": "2026-12-08 07:32"
   }
 }

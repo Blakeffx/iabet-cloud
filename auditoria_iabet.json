@@ -8,6 +8,30 @@
   "racha": "5W 🔥",
   "historial": [
     {
+      "event_id": "401915368",
+      "fecha": "2026-12-08",
+      "partido": "Borussia Dortmund vs Internazionale",
+      "liga": "Champions League",
+      "mercado": "Ambos Equipos Anotan (Sí)",
+      "cuota": 1.53,
+      "stake": 3.0,
+      "estado": "PENDIENTE",
+      "resultado_final": "-",
+      "profit": 0.0
+    },
+    {
+      "event_id": "401915283",
+      "fecha": "2026-12-08",
+      "partido": "Real Betis vs Como",
+      "liga": "Champions League",
+      "mercado": "Menos de 10.5 Córners",
+      "cuota": 1.62,
+      "stake": 3.54,
+      "estado": "PENDIENTE",
+      "resultado_final": "-",
+      "profit": 0.0
+    },
+    {
       "event_id": "401915371",
       "fecha": "2026-12-07",
       "partido": "Manchester United vs RB Leipzig",
@@ -1083,35 +1107,6 @@
       "marcador_final": "3-0 (Final · 5 SOT)",
       "profit": 2.43,
       "version": "Pro2.6-Audited"
-    },
-    {
-      "event_id": "401884752",
-      "clave_partido": "ein fr_hambur",
-      "liga": "Bundesliga",
-      "partido": "Eintracht Frankfurt vs Hamburg SV",
-      "mercado": "Empate no Válido (Local) - Eintracht Frankfurt",
-      "cuota": 1.46,
-      "stake": 4.5,
-      "tier": "TIER S",
-      "estado": "GANADO",
-      "marcador_final": "3-1 (Final)",
-      "profit": 2.07,
-      "version": "Pro2.6-Audited"
-    },
-    {
-      "event_id": "401885405",
-      "clave_partido": "moreir_estrel",
-      "liga": "Primeira Liga",
-      "partido": "Moreirense vs Estrela",
-      "mercado": "Menos de 11.5 Córners Totales",
-      "cuota": 1.52,
-      "stake": 4.5,
-      "tier": "TIER S",
-      "estado": "GANADO",
-      "marcador_final": "MAÑANA · 10:30",
-      "profit": 2.34,
-      "version": "Pro2.6-Audited",
-      "resultado_final": "2-1"
     }
   ]
 }
