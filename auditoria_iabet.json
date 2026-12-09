@@ -8,6 +8,18 @@
   "racha": "6W 🔥",
   "historial": [
     {
+      "event_id": "401915495",
+      "fecha": "2026-12-09",
+      "partido": "Marseille vs Celta Vigo",
+      "liga": "Europa League",
+      "mercado": "Menos de 10.5 Córners",
+      "cuota": 1.62,
+      "stake": 3.54,
+      "estado": "PENDIENTE",
+      "resultado_final": "-",
+      "profit": 0.0
+    },
+    {
       "event_id": "401915368",
       "fecha": "2026-12-08",
       "partido": "Borussia Dortmund vs Internazionale",
@@ -1093,20 +1105,6 @@
       "profit": 2.43,
       "version": "Pro2.6-Audited",
       "resultado_final": "1-0"
-    },
-    {
-      "event_id": "401885409",
-      "clave_partido": "braga_famali",
-      "liga": "Primeira Liga",
-      "partido": "Braga vs FC Famalicao",
-      "mercado": "Menos de 10.5 Tiros al Arco",
-      "cuota": 1.54,
-      "stake": 4.5,
-      "tier": "TIER S",
-      "estado": "GANADO",
-      "marcador_final": "3-0 (Final · 5 SOT)",
-      "profit": 2.43,
-      "version": "Pro2.6-Audited"
     }
   ]
 }
