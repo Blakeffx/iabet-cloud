@@ -1,11 +1,11 @@
 {
   "bankroll_inicial": 100.0,
-  "bankroll_actual": 127.74,
+  "bankroll_actual": 123.36,
   "ganados": 51,
-  "perdidos": 23,
-  "win_rate": 68.9,
-  "roi": 9.9,
-  "racha": "6W 🔥",
+  "perdidos": 24,
+  "win_rate": 68.0,
+  "roi": 8.2,
+  "racha": "1W 🔥",
   "historial": [
     {
       "event_id": "401915495",
@@ -27,9 +27,9 @@
       "mercado": "Ambos Equipos Anotan (Sí)",
       "cuota": 1.53,
       "stake": 3.0,
-      "estado": "PENDIENTE",
-      "resultado_final": "-",
-      "profit": 0.0
+      "estado": "GANADO",
+      "resultado_final": "2-1",
+      "profit": 1.59
     },
     {
       "event_id": "401915283",
@@ -39,9 +39,9 @@
       "mercado": "Menos de 10.5 Córners",
       "cuota": 1.62,
       "stake": 3.54,
-      "estado": "PENDIENTE",
-      "resultado_final": "-",
-      "profit": 0.0
+      "estado": "PERDIDO",
+      "resultado_final": "0-0",
+      "profit": -3.54
     },
     {
       "event_id": "401915371",
