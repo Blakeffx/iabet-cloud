@@ -1,1 +1,26 @@
-{}
+{
+  "401874821": {
+    "partido": "Como vs Bologna",
+    "liga": "Serie A Italia",
+    "dia_tag": "MAÑANA · 14:45",
+    "mercado": "Menos de 10.5 Córners",
+    "cuota": 1.62,
+    "prob_real": 68.5,
+    "edge": 6.8,
+    "stake_pct": 3.54,
+    "tier_label": "💎 TIER S (Fija Blindada)",
+    "timestamp": "2026-12-11 06:14"
+  },
+  "401884705": {
+    "partido": "Borussia Mönchengladbach vs Eintracht Frankfurt",
+    "liga": "Bundesliga",
+    "dia_tag": "MAÑANA · 12:30",
+    "mercado": "Más de 8.5 Tiros al Arco",
+    "cuota": 1.68,
+    "prob_real": 66.0,
+    "edge": 6.5,
+    "stake_pct": 3.2,
+    "tier_label": "💎 TIER S (Fija Blindada)",
+    "timestamp": "2026-12-11 06:14"
+  }
+}
