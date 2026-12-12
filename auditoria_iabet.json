@@ -1,12 +1,48 @@
 {
   "bankroll_inicial": 100.0,
-  "bankroll_actual": 127.62,
-  "ganados": 51,
+  "bankroll_actual": 129.8,
+  "ganados": 52,
   "perdidos": 23,
-  "win_rate": 68.9,
-  "roi": 9.9,
-  "racha": "2W 🔥",
+  "win_rate": 69.3,
+  "roi": 10.6,
+  "racha": "3W 🔥",
   "historial": [
+    {
+      "event_id": "401884707",
+      "fecha": "2026-12-12",
+      "partido": "TSG Hoffenheim vs Bayern Munich",
+      "liga": "Bundesliga",
+      "mercado": "Más de 8.5 Tiros al Arco",
+      "cuota": 1.68,
+      "stake": 3.2,
+      "estado": "PENDIENTE",
+      "resultado_final": "-",
+      "profit": 0.0
+    },
+    {
+      "event_id": "401875028",
+      "fecha": "2026-12-12",
+      "partido": "Napoli vs AC Milan",
+      "liga": "Serie A Italia",
+      "mercado": "Menos de 10.5 Córners",
+      "cuota": 1.62,
+      "stake": 3.54,
+      "estado": "PENDIENTE",
+      "resultado_final": "-",
+      "profit": 0.0
+    },
+    {
+      "event_id": "401875007",
+      "fecha": "2026-12-12",
+      "partido": "Lazio vs AS Roma",
+      "liga": "Serie A Italia",
+      "mercado": "Menos de 10.5 Córners",
+      "cuota": 1.62,
+      "stake": 3.54,
+      "estado": "PENDIENTE",
+      "resultado_final": "-",
+      "profit": 0.0
+    },
     {
       "event_id": "401884705",
       "fecha": "2026-12-11",
@@ -15,9 +51,9 @@
       "mercado": "Más de 8.5 Tiros al Arco",
       "cuota": 1.68,
       "stake": 3.2,
-      "estado": "PENDIENTE",
-      "resultado_final": "-",
-      "profit": 0.0
+      "estado": "GANADO",
+      "resultado_final": "2-2",
+      "profit": 2.18
     },
     {
       "event_id": "401874821",
@@ -1055,50 +1091,6 @@
       "marcador_final": "5-1 (Final · 8 SOT)",
       "profit": 2.8,
       "version": "Pro2.5-Open"
-    },
-    {
-      "event_id": "401885404",
-      "clave_partido": "porto_estori",
-      "liga": "Primeira Liga",
-      "partido": "FC Porto vs Estoril",
-      "mercado": "Menos de 11.5 Córners Totales",
-      "cuota": 1.52,
-      "stake": 4.5,
-      "tier": "TIER S",
-      "estado": "GANADO",
-      "marcador_final": "MAÑANA · 15:30",
-      "profit": 2.34,
-      "version": "Pro2.6-Audited",
-      "resultado_final": "4-0"
-    },
-    {
-      "event_id": "401874798",
-      "clave_partido": "bologn_monza",
-      "liga": "Serie A",
-      "partido": "Bologna vs Monza",
-      "mercado": "Menos de 10.5 Tiros al Arco",
-      "cuota": 1.54,
-      "stake": 4.5,
-      "tier": "TIER S",
-      "estado": "GANADO",
-      "marcador_final": "MAÑANA · 09:00",
-      "profit": 2.43,
-      "version": "Pro2.6-Audited",
-      "resultado_final": "2-1"
-    },
-    {
-      "event_id": "401841658",
-      "clave_partido": "boca j_river ",
-      "liga": "Liga Argentina",
-      "partido": "Boca Juniors vs River Plate",
-      "mercado": "Menos de 10.5 Tiros al Arco",
-      "cuota": 1.54,
-      "stake": 4.5,
-      "tier": "TIER S",
-      "estado": "GANADO",
-      "marcador_final": "1-0 (Final · 6 SOT)",
-      "profit": 2.43,
-      "version": "Pro2.6-Audited"
     }
   ]
 }
