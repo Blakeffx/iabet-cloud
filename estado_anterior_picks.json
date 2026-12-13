@@ -1,6 +1,18 @@
 {
-  "401874821": {
-    "partido": "Como vs Bologna",
+  "401875007": {
+    "partido": "Lazio vs AS Roma",
+    "liga": "Serie A Italia",
+    "dia_tag": "HOY · 06:30",
+    "mercado": "Menos de 10.5 Córners",
+    "cuota": 1.62,
+    "prob_real": 68.5,
+    "edge": 6.8,
+    "stake_pct": 3.54,
+    "tier_label": "💎 TIER S (Fija Blindada)",
+    "timestamp": "2026-12-13 04:21"
+  },
+  "401875028": {
+    "partido": "Napoli vs AC Milan",
     "liga": "Serie A Italia",
     "dia_tag": "HOY · 14:45",
     "mercado": "Menos de 10.5 Córners",
@@ -9,42 +21,18 @@
     "edge": 6.8,
     "stake_pct": 3.54,
     "tier_label": "💎 TIER S (Fija Blindada)",
-    "timestamp": "2026-12-12 16:12"
-  },
-  "401875007": {
-    "partido": "Lazio vs AS Roma",
-    "liga": "Serie A Italia",
-    "dia_tag": "MAÑANA · 06:30",
-    "mercado": "Menos de 10.5 Córners",
-    "cuota": 1.62,
-    "prob_real": 68.5,
-    "edge": 6.8,
-    "stake_pct": 3.54,
-    "tier_label": "💎 TIER S (Fija Blindada)",
-    "timestamp": "2026-12-12 16:12"
-  },
-  "401875028": {
-    "partido": "Napoli vs AC Milan",
-    "liga": "Serie A Italia",
-    "dia_tag": "MAÑANA · 14:45",
-    "mercado": "Menos de 10.5 Córners",
-    "cuota": 1.62,
-    "prob_real": 68.5,
-    "edge": 6.8,
-    "stake_pct": 3.54,
-    "tier_label": "💎 TIER S (Fija Blindada)",
-    "timestamp": "2026-12-12 16:12"
+    "timestamp": "2026-12-13 04:21"
   },
   "401884707": {
     "partido": "TSG Hoffenheim vs Bayern Munich",
     "liga": "Bundesliga",
-    "dia_tag": "MAÑANA · 11:30",
+    "dia_tag": "HOY · 11:30",
     "mercado": "Más de 8.5 Tiros al Arco",
     "cuota": 1.68,
     "prob_real": 66.0,
     "edge": 6.5,
     "stake_pct": 3.2,
     "tier_label": "💎 TIER S (Fija Blindada)",
-    "timestamp": "2026-12-12 16:12"
+    "timestamp": "2026-12-13 04:21"
   }
 }
