@@ -1,11 +1,11 @@
 {
   "bankroll_inicial": 100.0,
-  "bankroll_actual": 124.79,
-  "ganados": 50,
-  "perdidos": 23,
-  "win_rate": 68.5,
+  "bankroll_actual": 125.62,
+  "ganados": 52,
+  "perdidos": 24,
+  "win_rate": 68.4,
   "roi": 9.1,
-  "racha": "4W 🔥",
+  "racha": "2W 🔥",
   "historial": [
     {
       "event_id": "401884707",
@@ -15,9 +15,9 @@
       "mercado": "Más de 8.5 Tiros al Arco",
       "cuota": 1.68,
       "stake": 3.2,
-      "estado": "PENDIENTE",
-      "resultado_final": "-",
-      "profit": 0.0
+      "estado": "GANADO",
+      "resultado_final": "3-1",
+      "profit": 2.18
     },
     {
       "event_id": "401875028",
@@ -27,9 +27,9 @@
       "mercado": "Menos de 10.5 Córners",
       "cuota": 1.62,
       "stake": 3.54,
-      "estado": "PENDIENTE",
-      "resultado_final": "-",
-      "profit": 0.0
+      "estado": "GANADO",
+      "resultado_final": "1-1",
+      "profit": 2.19
     },
     {
       "event_id": "401875007",
@@ -39,9 +39,9 @@
       "mercado": "Menos de 10.5 Córners",
       "cuota": 1.62,
       "stake": 3.54,
-      "estado": "PENDIENTE",
-      "resultado_final": "-",
-      "profit": 0.0
+      "estado": "PERDIDO",
+      "resultado_final": "2-1",
+      "profit": -3.54
     },
     {
       "event_id": "401884705",
