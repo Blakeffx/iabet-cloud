@@ -8,6 +8,18 @@
   "racha": "2W 🔥",
   "historial": [
     {
+      "event_id": "401884700",
+      "fecha": "2026-12-17",
+      "partido": "Bayern Munich vs Werder Bremen",
+      "liga": "Bundesliga",
+      "mercado": "Más de 8.5 Tiros al Arco",
+      "cuota": 1.68,
+      "stake": 3.2,
+      "estado": "PENDIENTE",
+      "resultado_final": "-",
+      "profit": 0.0
+    },
+    {
       "event_id": "401884707",
       "fecha": "2026-12-12",
       "partido": "TSG Hoffenheim vs Bayern Munich",
@@ -1075,20 +1087,6 @@
       "tier": "TIER S",
       "estado": "GANADO",
       "marcador_final": "1-1 (Final · 7 SOT)",
-      "profit": 2.8,
-      "version": "Pro2.5-Open"
-    },
-    {
-      "event_id": "401876414",
-      "clave_partido": "strasb_aj aux",
-      "liga": "Ligue 1",
-      "partido": "Strasbourg vs AJ Auxerre",
-      "mercado": "Menos de 9.5 Tiros al Arco",
-      "cuota": 1.56,
-      "stake": 5.0,
-      "tier": "TIER S",
-      "estado": "GANADO",
-      "marcador_final": "5-1 (Final · 8 SOT)",
       "profit": 2.8,
       "version": "Pro2.5-Open"
     }
