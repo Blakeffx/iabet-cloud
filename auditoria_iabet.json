@@ -8,6 +8,30 @@
   "racha": "2W 🔥",
   "historial": [
     {
+      "event_id": "401884698",
+      "fecha": "2026-12-18",
+      "partido": "Bayer Leverkusen vs Eintracht Frankfurt",
+      "liga": "Bundesliga",
+      "mercado": "Más de 8.5 Tiros al Arco",
+      "cuota": 1.68,
+      "stake": 3.2,
+      "estado": "PENDIENTE",
+      "resultado_final": "-",
+      "profit": 0.0
+    },
+    {
+      "event_id": "401875044",
+      "fecha": "2026-12-18",
+      "partido": "AC Milan vs Como",
+      "liga": "Serie A Italia",
+      "mercado": "Menos de 10.5 Córners",
+      "cuota": 1.62,
+      "stake": 3.54,
+      "estado": "PENDIENTE",
+      "resultado_final": "-",
+      "profit": 0.0
+    },
+    {
       "event_id": "401884700",
       "fecha": "2026-12-17",
       "partido": "Bayern Munich vs Werder Bremen",
@@ -1060,34 +1084,6 @@
       "estado": "GANADO",
       "marcador_final": "0-1 (Final · 8 Córners)",
       "profit": 2.7,
-      "version": "Pro2.5-Open"
-    },
-    {
-      "event_id": "401879246",
-      "clave_partido": "liverp_arsena",
-      "liga": "Premier League",
-      "partido": "Liverpool vs Arsenal",
-      "mercado": "Más de 8.5 Tiros al Arco",
-      "cuota": 1.56,
-      "stake": 5.0,
-      "tier": "TIER S",
-      "estado": "PERDIDO",
-      "marcador_final": "0-1 (Final · 3 SOT)",
-      "profit": -5.0,
-      "version": "Pro2.5-Open"
-    },
-    {
-      "event_id": "401841650",
-      "clave_partido": "newell_union ",
-      "liga": "Liga Argentina",
-      "partido": "Newell's Old Boys vs Unión (Santa Fe)",
-      "mercado": "Menos de 9.5 Tiros al Arco",
-      "cuota": 1.56,
-      "stake": 5.0,
-      "tier": "TIER S",
-      "estado": "GANADO",
-      "marcador_final": "1-1 (Final · 7 SOT)",
-      "profit": 2.8,
       "version": "Pro2.5-Open"
     }
   ]
