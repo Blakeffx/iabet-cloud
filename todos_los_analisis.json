@@ -11,37 +11,37 @@
       {
         "nombre": "Gana Local (1)",
         "cat": "1X2",
-        "prob": 46.0,
+        "prob": 45.9,
         "justa": 2.18,
         "cuota_ref": 2.07
       },
       {
         "nombre": "Gana Visita (2)",
         "cat": "1X2",
-        "prob": 28.2,
+        "prob": 28.1,
         "justa": 3.55,
         "cuota_ref": 3.38
       },
       {
         "nombre": "Local o Empate (1X)",
         "cat": "DOBLE OPORTUNIDAD",
-        "prob": 71.8,
+        "prob": 71.9,
         "justa": 1.39,
         "cuota_ref": 1.32
       },
       {
         "nombre": "Visita o Empate (X2)",
         "cat": "DOBLE OPORTUNIDAD",
-        "prob": 54.0,
+        "prob": 54.1,
         "justa": 1.85,
         "cuota_ref": 1.75
       },
       {
         "nombre": "Más de 1.5 Goles (Over 1.5)",
         "cat": "GOLES",
-        "prob": 73.2,
+        "prob": 73.1,
         "justa": 1.37,
-        "cuota_ref": 1.31
+        "cuota_ref": 1.32
       },
       {
         "nombre": "Más de 2.5 Goles (Over 2.5)",
@@ -86,8 +86,8 @@
         "nombre": "Gana Local (1)",
         "cat": "1X2",
         "prob": 20.5,
-        "justa": 4.87,
-        "cuota_ref": 4.64
+        "justa": 4.88,
+        "cuota_ref": 4.65
       },
       {
         "nombre": "Gana Visita (2)",
@@ -101,7 +101,7 @@
         "cat": "DOBLE OPORTUNIDAD",
         "prob": 44.0,
         "justa": 2.27,
-        "cuota_ref": 2.15
+        "cuota_ref": 2.16
       },
       {
         "nombre": "Visita o Empate (X2)",
@@ -113,37 +113,37 @@
       {
         "nombre": "Más de 1.5 Goles (Over 1.5)",
         "cat": "GOLES",
-        "prob": 75.4,
-        "justa": 1.33,
+        "prob": 75.5,
+        "justa": 1.32,
         "cuota_ref": 1.27
       },
       {
         "nombre": "Más de 2.5 Goles (Over 2.5)",
         "cat": "GOLES",
-        "prob": 51.1,
-        "justa": 1.96,
+        "prob": 51.2,
+        "justa": 1.95,
         "cuota_ref": 1.86
       },
       {
         "nombre": "Menos de 2.5 Goles (Under 2.5)",
         "cat": "GOLES",
-        "prob": 48.9,
-        "justa": 2.04,
+        "prob": 48.8,
+        "justa": 2.05,
         "cuota_ref": 1.95
       },
       {
         "nombre": "Menos de 3.5 Goles (Under 3.5)",
         "cat": "GOLES",
-        "prob": 71.0,
+        "prob": 70.9,
         "justa": 1.41,
-        "cuota_ref": 1.35
+        "cuota_ref": 1.36
       },
       {
         "nombre": "Ambos Equipos Anotan (Sí)",
         "cat": "BTTS",
-        "prob": 51.1,
-        "justa": 1.96,
-        "cuota_ref": 2.02
+        "prob": 51.2,
+        "justa": 1.95,
+        "cuota_ref": 2.01
       },
       {
         "nombre": "Menos de 10.5 Córners (Media: 8.9)",
@@ -187,29 +187,29 @@
       {
         "nombre": "Gana Local (1)",
         "cat": "1X2",
-        "prob": 73.2,
+        "prob": 73.1,
         "justa": 1.37,
         "cuota_ref": 1.3
       },
       {
         "nombre": "Gana Visita (2)",
         "cat": "1X2",
-        "prob": 11.7,
-        "justa": 8.53,
+        "prob": 11.8,
+        "justa": 8.48,
         "cuota_ref": 6.67
       },
       {
         "nombre": "Local o Empate (1X)",
         "cat": "DOBLE OPORTUNIDAD",
-        "prob": 88.3,
+        "prob": 88.2,
         "justa": 1.13,
         "cuota_ref": 1.08
       },
       {
         "nombre": "Visita o Empate (X2)",
         "cat": "DOBLE OPORTUNIDAD",
-        "prob": 26.8,
-        "justa": 3.73,
+        "prob": 26.9,
+        "justa": 3.72,
         "cuota_ref": 3.23
       },
       {
@@ -222,16 +222,16 @@
       {
         "nombre": "Más de 2.5 Goles (Over 2.5)",
         "cat": "GOLES",
-        "prob": 73.1,
+        "prob": 73.0,
         "justa": 1.37,
         "cuota_ref": 1.3
       },
       {
         "nombre": "Menos de 2.5 Goles (Under 2.5)",
         "cat": "GOLES",
-        "prob": 26.9,
+        "prob": 27.0,
         "justa": 3.71,
-        "cuota_ref": 3.54
+        "cuota_ref": 3.53
       },
       {
         "nombre": "Menos de 3.5 Goles (Under 3.5)",
