@@ -8,6 +8,30 @@
   "racha": "3W 🔥",
   "historial": [
     {
+      "event_id": "401884697",
+      "fecha": "2026-12-19",
+      "partido": "SC Freiburg vs VfB Stuttgart",
+      "liga": "Bundesliga",
+      "mercado": "Más de 8.5 Tiros al Arco",
+      "cuota": 1.68,
+      "stake": 3.2,
+      "estado": "PENDIENTE",
+      "resultado_final": "-",
+      "profit": 0.0
+    },
+    {
+      "event_id": "401874836",
+      "fecha": "2026-12-19",
+      "partido": "Fiorentina vs Bologna",
+      "liga": "Serie A Italia",
+      "mercado": "Menos de 10.5 Córners",
+      "cuota": 1.62,
+      "stake": 3.54,
+      "estado": "PENDIENTE",
+      "resultado_final": "-",
+      "profit": 0.0
+    },
+    {
       "event_id": "401884698",
       "fecha": "2026-12-18",
       "partido": "Bayer Leverkusen vs Eintracht Frankfurt",
@@ -1056,34 +1080,6 @@
       "estado": "GANADO",
       "marcador_final": "0-9 (Final · 3 Tarj)",
       "profit": 2.8,
-      "version": "Pro2.5-Open"
-    },
-    {
-      "event_id": "401875558",
-      "clave_partido": "telsta_utrech",
-      "liga": "Eredivisie",
-      "partido": "Telstar vs FC Utrecht",
-      "mercado": "Menos de 4.5 Tarjetas Totales",
-      "cuota": 1.56,
-      "stake": 5.0,
-      "tier": "TIER S",
-      "estado": "GANADO",
-      "marcador_final": "4-2 (Final · 2 Tarj)",
-      "profit": 2.8,
-      "version": "Pro2.5-Open"
-    },
-    {
-      "event_id": "401882823",
-      "clave_partido": "elche_valenc",
-      "liga": "LaLiga",
-      "partido": "Elche vs Valencia",
-      "mercado": "Menos de 9.5 Córners Totales",
-      "cuota": 1.54,
-      "stake": 5.0,
-      "tier": "TIER S",
-      "estado": "GANADO",
-      "marcador_final": "0-1 (Final · 8 Córners)",
-      "profit": 2.7,
       "version": "Pro2.5-Open"
     }
   ]
