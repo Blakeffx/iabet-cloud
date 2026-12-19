@@ -9,7 +9,7 @@
     "edge": 6.8,
     "stake_pct": 3.54,
     "tier_label": "💎 TIER S (Fija Blindada)",
-    "timestamp": "2026-12-19 08:42"
+    "timestamp": "2026-12-19 12:58"
   },
   "401874836": {
     "partido": "Fiorentina vs Bologna",
@@ -21,19 +21,7 @@
     "edge": 6.8,
     "stake_pct": 3.54,
     "tier_label": "💎 TIER S (Fija Blindada)",
-    "timestamp": "2026-12-19 08:42"
-  },
-  "401884698": {
-    "partido": "Bayer Leverkusen vs Eintracht Frankfurt",
-    "liga": "Bundesliga",
-    "dia_tag": "HOY · 09:30",
-    "mercado": "Más de 8.5 Tiros al Arco",
-    "cuota": 1.68,
-    "prob_real": 66.0,
-    "edge": 6.5,
-    "stake_pct": 3.2,
-    "tier_label": "💎 TIER S (Fija Blindada)",
-    "timestamp": "2026-12-19 08:42"
+    "timestamp": "2026-12-19 12:58"
   },
   "401884697": {
     "partido": "SC Freiburg vs VfB Stuttgart",
@@ -45,6 +33,6 @@
     "edge": 6.5,
     "stake_pct": 3.2,
     "tier_label": "💎 TIER S (Fija Blindada)",
-    "timestamp": "2026-12-19 08:42"
+    "timestamp": "2026-12-19 12:58"
   }
 }
