@@ -1,11 +1,11 @@
 {
   "bankroll_inicial": 100.0,
-  "bankroll_actual": 120.34,
-  "ganados": 50,
+  "bankroll_actual": 122.53,
+  "ganados": 51,
   "perdidos": 24,
-  "win_rate": 67.6,
-  "roi": 7.6,
-  "racha": "1W 🔥",
+  "win_rate": 68.0,
+  "roi": 8.3,
+  "racha": "2W 🔥",
   "historial": [
     {
       "event_id": "401884697",
@@ -27,9 +27,9 @@
       "mercado": "Menos de 10.5 Córners",
       "cuota": 1.62,
       "stake": 3.54,
-      "estado": "PENDIENTE",
-      "resultado_final": "-",
-      "profit": 0.0
+      "estado": "GANADO",
+      "resultado_final": "1-3",
+      "profit": 2.19
     },
     {
       "event_id": "401884698",
