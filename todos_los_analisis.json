@@ -3,7 +3,7 @@
     "event_id": "401879202",
     "partido": "Chelsea vs Aston Villa",
     "liga": "Premier League",
-    "dia_tag": "MAÑANA · 15:00",
+    "dia_tag": "HOY · 15:00",
     "lam_l": 1.55,
     "lam_v": 1.42,
     "casa_ref": "Consenso B2B / ESPN",
@@ -11,29 +11,29 @@
       {
         "nombre": "Gana Local (1)",
         "cat": "1X2",
-        "prob": 40.7,
-        "justa": 2.46,
-        "cuota_ref": 2.34
+        "prob": 40.5,
+        "justa": 2.47,
+        "cuota_ref": 2.35
       },
       {
         "nombre": "Gana Visita (2)",
         "cat": "1X2",
-        "prob": 35.0,
-        "justa": 2.86,
+        "prob": 35.1,
+        "justa": 2.85,
         "cuota_ref": 2.72
       },
       {
         "nombre": "Local o Empate (1X)",
         "cat": "DOBLE OPORTUNIDAD",
-        "prob": 65.0,
+        "prob": 64.9,
         "justa": 1.54,
         "cuota_ref": 1.46
       },
       {
         "nombre": "Visita o Empate (X2)",
         "cat": "DOBLE OPORTUNIDAD",
-        "prob": 59.3,
-        "justa": 1.69,
+        "prob": 59.5,
+        "justa": 1.68,
         "cuota_ref": 1.6
       },
       {
@@ -48,26 +48,26 @@
         "cat": "GOLES",
         "prob": 57.2,
         "justa": 1.75,
-        "cuota_ref": 1.67
+        "cuota_ref": 1.66
       },
       {
         "nombre": "Menos de 2.5 Goles (Under 2.5)",
         "cat": "GOLES",
         "prob": 42.8,
-        "justa": 2.33,
-        "cuota_ref": 2.22
+        "justa": 2.34,
+        "cuota_ref": 2.23
       },
       {
         "nombre": "Menos de 3.5 Goles (Under 3.5)",
         "cat": "GOLES",
-        "prob": 65.3,
+        "prob": 65.2,
         "justa": 1.53,
         "cuota_ref": 1.47
       },
       {
         "nombre": "Ambos Equipos Anotan (Sí)",
         "cat": "BTTS",
-        "prob": 59.8,
+        "prob": 59.9,
         "justa": 1.67,
         "cuota_ref": 1.72
       },
@@ -105,7 +105,7 @@
     "event_id": "401882765",
     "partido": "Athletic Club vs Real Betis",
     "liga": "LaLiga España",
-    "dia_tag": "MAÑANA · 15:00",
+    "dia_tag": "HOY · 15:00",
     "lam_l": 1.36,
     "lam_v": 1.5,
     "casa_ref": "Consenso B2B / ESPN",
@@ -141,7 +141,7 @@
       {
         "nombre": "Más de 1.5 Goles (Over 1.5)",
         "cat": "GOLES",
-        "prob": 77.9,
+        "prob": 78.0,
         "justa": 1.28,
         "cuota_ref": 1.23
       },
@@ -157,7 +157,7 @@
         "cat": "GOLES",
         "prob": 45.5,
         "justa": 2.2,
-        "cuota_ref": 2.1
+        "cuota_ref": 2.09
       },
       {
         "nombre": "Menos de 3.5 Goles (Under 3.5)",
