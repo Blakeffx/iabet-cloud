@@ -3,7 +3,7 @@
     "event_id": "401878736",
     "partido": "Coventry City vs Chelsea",
     "liga": "Premier League",
-    "dia_tag": "MAÑANA · 09:00",
+    "dia_tag": "HOY · 09:00",
     "lam_l": 1.67,
     "lam_v": 1.23,
     "casa_ref": "Consenso B2B / ESPN",
@@ -39,23 +39,23 @@
       {
         "nombre": "Más de 1.5 Goles (Over 1.5)",
         "cat": "GOLES",
-        "prob": 78.6,
+        "prob": 78.5,
         "justa": 1.27,
         "cuota_ref": 1.22
       },
       {
         "nombre": "Más de 2.5 Goles (Over 2.5)",
         "cat": "GOLES",
-        "prob": 55.3,
-        "justa": 1.81,
+        "prob": 55.4,
+        "justa": 1.8,
         "cuota_ref": 1.72
       },
       {
         "nombre": "Menos de 2.5 Goles (Under 2.5)",
         "cat": "GOLES",
-        "prob": 44.7,
+        "prob": 44.6,
         "justa": 2.24,
-        "cuota_ref": 2.13
+        "cuota_ref": 2.14
       },
       {
         "nombre": "Menos de 3.5 Goles (Under 3.5)",
@@ -69,7 +69,7 @@
         "cat": "BTTS",
         "prob": 57.4,
         "justa": 1.74,
-        "cuota_ref": 1.79
+        "cuota_ref": 1.8
       }
     ]
   },
@@ -77,7 +77,7 @@
     "event_id": "401879195",
     "partido": "Manchester United vs Nottingham Forest",
     "liga": "Premier League",
-    "dia_tag": "MAÑANA · 11:30",
+    "dia_tag": "HOY · 11:30",
     "lam_l": 1.6,
     "lam_v": 1.23,
     "casa_ref": "Consenso B2B / ESPN",
@@ -86,7 +86,7 @@
         "nombre": "Gana Local (1)",
         "cat": "1X2",
         "prob": 46.0,
-        "justa": 2.17,
+        "justa": 2.18,
         "cuota_ref": 2.07
       },
       {
@@ -94,7 +94,7 @@
         "cat": "1X2",
         "prob": 29.4,
         "justa": 3.4,
-        "cuota_ref": 3.23
+        "cuota_ref": 3.24
       },
       {
         "nombre": "Local o Empate (1X)",
@@ -108,7 +108,7 @@
         "cat": "DOBLE OPORTUNIDAD",
         "prob": 54.0,
         "justa": 1.85,
-        "cuota_ref": 1.75
+        "cuota_ref": 1.76
       },
       {
         "nombre": "Más de 1.5 Goles (Over 1.5)",
@@ -120,16 +120,16 @@
       {
         "nombre": "Más de 2.5 Goles (Over 2.5)",
         "cat": "GOLES",
-        "prob": 54.1,
+        "prob": 54.0,
         "justa": 1.85,
         "cuota_ref": 1.76
       },
       {
         "nombre": "Menos de 2.5 Goles (Under 2.5)",
         "cat": "GOLES",
-        "prob": 45.9,
-        "justa": 2.18,
-        "cuota_ref": 2.08
+        "prob": 46.0,
+        "justa": 2.17,
+        "cuota_ref": 2.07
       },
       {
         "nombre": "Menos de 3.5 Goles (Under 3.5)",
@@ -179,7 +179,7 @@
     "event_id": "401878735",
     "partido": "Crystal Palace vs Arsenal",
     "liga": "Premier League",
-    "dia_tag": "MAÑANA · 14:00",
+    "dia_tag": "HOY · 14:00",
     "lam_l": 0.96,
     "lam_v": 1.64,
     "casa_ref": "Consenso B2B / ESPN",
@@ -189,7 +189,7 @@
         "cat": "1X2",
         "prob": 22.2,
         "justa": 4.51,
-        "cuota_ref": 4.29
+        "cuota_ref": 4.3
       },
       {
         "nombre": "Gana Visita (2)",
@@ -203,13 +203,13 @@
         "cat": "DOBLE OPORTUNIDAD",
         "prob": 46.8,
         "justa": 2.14,
-        "cuota_ref": 2.02
+        "cuota_ref": 2.03
       },
       {
         "nombre": "Visita o Empate (X2)",
         "cat": "DOBLE OPORTUNIDAD",
         "prob": 77.8,
-        "justa": 1.29,
+        "justa": 1.28,
         "cuota_ref": 1.22
       },
       {
