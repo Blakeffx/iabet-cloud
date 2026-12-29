@@ -8,6 +8,18 @@
   "racha": "3W 🔥",
   "historial": [
     {
+      "event_id": "401879191",
+      "fecha": "2026-12-29",
+      "partido": "Fulham vs Arsenal",
+      "liga": "Premier League",
+      "mercado": "Menos de 9.5 Tiros al Arco",
+      "cuota": 1.64,
+      "stake": 3.34,
+      "estado": "PENDIENTE",
+      "resultado_final": "-",
+      "profit": 0.0
+    },
+    {
       "event_id": "401884697",
       "fecha": "2026-12-19",
       "partido": "SC Freiburg vs VfB Stuttgart",
@@ -1067,20 +1079,6 @@
       "marcador_final": "31/10 · 17:15",
       "profit": 0.0,
       "version": "Pro2.1-Multi"
-    },
-    {
-      "event_id": "401875559",
-      "clave_partido": "excels_twente",
-      "liga": "Eredivisie",
-      "partido": "Excelsior vs FC Twente",
-      "mercado": "Menos de 3.5 Tarjetas Totales",
-      "cuota": 1.56,
-      "stake": 5.0,
-      "tier": "TIER S",
-      "estado": "GANADO",
-      "marcador_final": "0-9 (Final · 3 Tarj)",
-      "profit": 2.8,
-      "version": "Pro2.5-Open"
     }
   ]
 }
