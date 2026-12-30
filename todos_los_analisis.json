@@ -3,7 +3,7 @@
     "event_id": "401878730",
     "partido": "Coventry City vs Brentford",
     "liga": "Premier League",
-    "dia_tag": "MAÑANA · 14:30",
+    "dia_tag": "HOY · 14:30",
     "lam_l": 1.49,
     "lam_v": 1.2,
     "casa_ref": "Consenso B2B / ESPN",
@@ -11,65 +11,65 @@
       {
         "nombre": "Gana Local (1)",
         "cat": "1X2",
-        "prob": 43.8,
-        "justa": 2.28,
-        "cuota_ref": 2.17
+        "prob": 43.7,
+        "justa": 2.29,
+        "cuota_ref": 2.18
       },
       {
         "nombre": "Gana Visita (2)",
         "cat": "1X2",
-        "prob": 30.7,
-        "justa": 3.26,
+        "prob": 30.6,
+        "justa": 3.27,
         "cuota_ref": 3.11
       },
       {
         "nombre": "Local o Empate (1X)",
         "cat": "DOBLE OPORTUNIDAD",
-        "prob": 69.3,
+        "prob": 69.4,
         "justa": 1.44,
         "cuota_ref": 1.37
       },
       {
         "nombre": "Visita o Empate (X2)",
         "cat": "DOBLE OPORTUNIDAD",
-        "prob": 56.2,
+        "prob": 56.3,
         "justa": 1.78,
         "cuota_ref": 1.69
       },
       {
         "nombre": "Más de 1.5 Goles (Over 1.5)",
         "cat": "GOLES",
-        "prob": 74.9,
+        "prob": 74.8,
         "justa": 1.34,
-        "cuota_ref": 1.28
+        "cuota_ref": 1.29
       },
       {
         "nombre": "Más de 2.5 Goles (Over 2.5)",
         "cat": "GOLES",
-        "prob": 50.4,
+        "prob": 50.2,
         "justa": 1.99,
-        "cuota_ref": 1.89
+        "cuota_ref": 1.9
       },
       {
         "nombre": "Menos de 2.5 Goles (Under 2.5)",
         "cat": "GOLES",
-        "prob": 49.6,
+        "prob": 49.8,
         "justa": 2.01,
-        "cuota_ref": 1.92
+        "cuota_ref": 1.91
       },
       {
         "nombre": "Menos de 3.5 Goles (Under 3.5)",
         "cat": "GOLES",
-        "prob": 71.6,
-        "justa": 1.4,
+        "prob": 71.7,
+        "justa": 1.39,
         "cuota_ref": 1.34
       },
       {
         "nombre": "Ambos Equipos Anotan (Sí)",
         "cat": "BTTS",
-        "prob": 54.1,
+        "prob": 54.0,
         "justa": 1.85,
-        "cuota_ref": 1.9
+        "cuota_ref": 1.91
       }
     ]
   },
@@ -77,7 +77,7 @@
     "event_id": "401879193",
     "partido": "Crystal Palace vs AFC Bournemouth",
     "liga": "Premier League",
-    "dia_tag": "MAÑANA · 14:30",
+    "dia_tag": "HOY · 14:30",
     "lam_l": 1.1,
     "lam_v": 1.47,
     "casa_ref": "Consenso B2B / ESPN",
@@ -86,20 +86,20 @@
         "nombre": "Gana Local (1)",
         "cat": "1X2",
         "prob": 28.2,
-        "justa": 3.55,
+        "justa": 3.54,
         "cuota_ref": 3.38
       },
       {
         "nombre": "Gana Visita (2)",
         "cat": "1X2",
-        "prob": 45.9,
+        "prob": 45.8,
         "justa": 2.18,
         "cuota_ref": 2.08
       },
       {
         "nombre": "Local o Empate (1X)",
         "cat": "DOBLE OPORTUNIDAD",
-        "prob": 54.1,
+        "prob": 54.2,
         "justa": 1.85,
         "cuota_ref": 1.75
       },
@@ -113,21 +113,21 @@
       {
         "nombre": "Más de 1.5 Goles (Over 1.5)",
         "cat": "GOLES",
-        "prob": 72.7,
+        "prob": 72.6,
         "justa": 1.38,
         "cuota_ref": 1.32
       },
       {
         "nombre": "Más de 2.5 Goles (Over 2.5)",
         "cat": "GOLES",
-        "prob": 47.5,
+        "prob": 47.4,
         "justa": 2.11,
         "cuota_ref": 2.01
       },
       {
         "nombre": "Menos de 2.5 Goles (Under 2.5)",
         "cat": "GOLES",
-        "prob": 52.5,
+        "prob": 52.6,
         "justa": 1.9,
         "cuota_ref": 1.81
       },
@@ -141,7 +141,7 @@
       {
         "nombre": "Ambos Equipos Anotan (Sí)",
         "cat": "BTTS",
-        "prob": 51.4,
+        "prob": 51.3,
         "justa": 1.95,
         "cuota_ref": 2.01
       },
@@ -179,7 +179,7 @@
     "event_id": "401879191",
     "partido": "Fulham vs Arsenal",
     "liga": "Premier League",
-    "dia_tag": "MAÑANA · 14:30",
+    "dia_tag": "HOY · 14:30",
     "lam_l": 1.02,
     "lam_v": 1.5,
     "casa_ref": "Consenso B2B / ESPN",
@@ -189,7 +189,7 @@
         "cat": "1X2",
         "prob": 25.7,
         "justa": 3.89,
-        "cuota_ref": 3.71
+        "cuota_ref": 3.7
       },
       {
         "nombre": "Gana Visita (2)",
@@ -202,7 +202,7 @@
         "nombre": "Local o Empate (1X)",
         "cat": "DOBLE OPORTUNIDAD",
         "prob": 51.7,
-        "justa": 1.94,
+        "justa": 1.93,
         "cuota_ref": 1.83
       },
       {
@@ -223,7 +223,7 @@
         "nombre": "Más de 2.5 Goles (Over 2.5)",
         "cat": "GOLES",
         "prob": 46.0,
-        "justa": 2.18,
+        "justa": 2.17,
         "cuota_ref": 2.07
       },
       {
@@ -236,7 +236,7 @@
       {
         "nombre": "Menos de 3.5 Goles (Under 3.5)",
         "cat": "GOLES",
-        "prob": 75.4,
+        "prob": 75.5,
         "justa": 1.33,
         "cuota_ref": 1.27
       },
@@ -281,7 +281,7 @@
     "event_id": "401879188",
     "partido": "Manchester United vs Sunderland",
     "liga": "Premier League",
-    "dia_tag": "MAÑANA · 14:30",
+    "dia_tag": "HOY · 14:30",
     "lam_l": 1.79,
     "lam_v": 1.04,
     "casa_ref": "Consenso B2B / ESPN",
@@ -291,21 +291,21 @@
         "cat": "1X2",
         "prob": 54.9,
         "justa": 1.82,
-        "cuota_ref": 1.73
+        "cuota_ref": 1.74
       },
       {
         "nombre": "Gana Visita (2)",
         "cat": "1X2",
         "prob": 21.9,
         "justa": 4.56,
-        "cuota_ref": 4.34
+        "cuota_ref": 4.35
       },
       {
         "nombre": "Local o Empate (1X)",
         "cat": "DOBLE OPORTUNIDAD",
         "prob": 78.1,
         "justa": 1.28,
-        "cuota_ref": 1.21
+        "cuota_ref": 1.22
       },
       {
         "nombre": "Visita o Empate (X2)",
@@ -317,7 +317,7 @@
       {
         "nombre": "Más de 1.5 Goles (Over 1.5)",
         "cat": "GOLES",
-        "prob": 77.6,
+        "prob": 77.5,
         "justa": 1.29,
         "cuota_ref": 1.24
       },
@@ -338,7 +338,7 @@
       {
         "nombre": "Menos de 3.5 Goles (Under 3.5)",
         "cat": "GOLES",
-        "prob": 68.3,
+        "prob": 68.4,
         "justa": 1.46,
         "cuota_ref": 1.41
       },
@@ -347,7 +347,7 @@
         "cat": "BTTS",
         "prob": 54.1,
         "justa": 1.85,
-        "cuota_ref": 1.9
+        "cuota_ref": 1.91
       },
       {
         "nombre": "Menos de 10.5 Córners (Media: 9.7)",
@@ -383,7 +383,7 @@
     "event_id": "401879187",
     "partido": "Newcastle United vs Nottingham Forest",
     "liga": "Premier League",
-    "dia_tag": "MAÑANA · 14:30",
+    "dia_tag": "HOY · 14:30",
     "lam_l": 1.42,
     "lam_v": 1.47,
     "casa_ref": "Consenso B2B / ESPN",
@@ -398,15 +398,15 @@
       {
         "nombre": "Gana Visita (2)",
         "cat": "1X2",
-        "prob": 38.8,
-        "justa": 2.58,
+        "prob": 38.9,
+        "justa": 2.57,
         "cuota_ref": 2.45
       },
       {
         "nombre": "Local o Empate (1X)",
         "cat": "DOBLE OPORTUNIDAD",
-        "prob": 61.2,
-        "justa": 1.63,
+        "prob": 61.1,
+        "justa": 1.64,
         "cuota_ref": 1.55
       },
       {
@@ -426,21 +426,21 @@
       {
         "nombre": "Más de 2.5 Goles (Over 2.5)",
         "cat": "GOLES",
-        "prob": 55.2,
+        "prob": 55.1,
         "justa": 1.81,
         "cuota_ref": 1.73
       },
       {
         "nombre": "Menos de 2.5 Goles (Under 2.5)",
         "cat": "GOLES",
-        "prob": 44.8,
+        "prob": 44.9,
         "justa": 2.23,
         "cuota_ref": 2.12
       },
       {
         "nombre": "Menos de 3.5 Goles (Under 3.5)",
         "cat": "GOLES",
-        "prob": 67.1,
+        "prob": 67.2,
         "justa": 1.49,
         "cuota_ref": 1.43
       },
@@ -449,7 +449,7 @@
         "cat": "BTTS",
         "prob": 58.4,
         "justa": 1.71,
-        "cuota_ref": 1.76
+        "cuota_ref": 1.77
       },
       {
         "nombre": "Menos de 10.5 Córners (Media: 10.2)",
@@ -485,7 +485,7 @@
     "event_id": "401879194",
     "partido": "Aston Villa vs Liverpool",
     "liga": "Premier League",
-    "dia_tag": "MAÑANA · 15:15",
+    "dia_tag": "HOY · 15:15",
     "lam_l": 1.44,
     "lam_v": 1.5,
     "casa_ref": "Consenso B2B / ESPN",
@@ -493,37 +493,37 @@
       {
         "nombre": "Gana Local (1)",
         "cat": "1X2",
-        "prob": 36.5,
-        "justa": 2.74,
-        "cuota_ref": 2.61
+        "prob": 36.6,
+        "justa": 2.73,
+        "cuota_ref": 2.6
       },
       {
         "nombre": "Gana Visita (2)",
         "cat": "1X2",
         "prob": 38.8,
-        "justa": 2.58,
+        "justa": 2.57,
         "cuota_ref": 2.45
       },
       {
         "nombre": "Local o Empate (1X)",
         "cat": "DOBLE OPORTUNIDAD",
         "prob": 61.2,
-        "justa": 1.63,
+        "justa": 1.64,
         "cuota_ref": 1.55
       },
       {
         "nombre": "Visita o Empate (X2)",
         "cat": "DOBLE OPORTUNIDAD",
-        "prob": 63.5,
+        "prob": 63.4,
         "justa": 1.58,
-        "cuota_ref": 1.49
+        "cuota_ref": 1.5
       },
       {
         "nombre": "Más de 1.5 Goles (Over 1.5)",
         "cat": "GOLES",
-        "prob": 79.1,
+        "prob": 79.2,
         "justa": 1.26,
-        "cuota_ref": 1.22
+        "cuota_ref": 1.21
       },
       {
         "nombre": "Más de 2.5 Goles (Over 2.5)",
@@ -542,8 +542,8 @@
       {
         "nombre": "Menos de 3.5 Goles (Under 3.5)",
         "cat": "GOLES",
-        "prob": 66.0,
-        "justa": 1.52,
+        "prob": 66.1,
+        "justa": 1.51,
         "cuota_ref": 1.46
       },
       {
@@ -587,7 +587,7 @@
     "event_id": "401879189",
     "partido": "Ipswich Town vs Chelsea",
     "liga": "Premier League",
-    "dia_tag": "MAÑANA · 15:15",
+    "dia_tag": "HOY · 15:15",
     "lam_l": 1.67,
     "lam_v": 1.23,
     "casa_ref": "Consenso B2B / ESPN",
@@ -603,8 +603,8 @@
         "nombre": "Gana Visita (2)",
         "cat": "1X2",
         "prob": 28.0,
-        "justa": 3.58,
-        "cuota_ref": 3.41
+        "justa": 3.57,
+        "cuota_ref": 3.4
       },
       {
         "nombre": "Local o Empate (1X)",
@@ -630,30 +630,30 @@
       {
         "nombre": "Más de 2.5 Goles (Over 2.5)",
         "cat": "GOLES",
-        "prob": 55.4,
+        "prob": 55.5,
         "justa": 1.8,
         "cuota_ref": 1.72
       },
       {
         "nombre": "Menos de 2.5 Goles (Under 2.5)",
         "cat": "GOLES",
-        "prob": 44.6,
-        "justa": 2.24,
+        "prob": 44.5,
+        "justa": 2.25,
         "cuota_ref": 2.14
       },
       {
         "nombre": "Menos de 3.5 Goles (Under 3.5)",
         "cat": "GOLES",
-        "prob": 67.0,
+        "prob": 66.9,
         "justa": 1.49,
-        "cuota_ref": 1.43
+        "cuota_ref": 1.44
       },
       {
         "nombre": "Ambos Equipos Anotan (Sí)",
         "cat": "BTTS",
-        "prob": 57.4,
+        "prob": 57.5,
         "justa": 1.74,
-        "cuota_ref": 1.8
+        "cuota_ref": 1.79
       }
     ]
   }
