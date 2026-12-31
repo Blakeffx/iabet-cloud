@@ -11,7 +11,7 @@
       {
         "nombre": "Gana Local (1)",
         "cat": "1X2",
-        "prob": 41.4,
+        "prob": 41.5,
         "justa": 2.41,
         "cuota_ref": 2.3
       },
@@ -32,14 +32,14 @@
       {
         "nombre": "Visita o Empate (X2)",
         "cat": "DOBLE OPORTUNIDAD",
-        "prob": 58.6,
+        "prob": 58.5,
         "justa": 1.71,
         "cuota_ref": 1.62
       },
       {
         "nombre": "Más de 1.5 Goles (Over 1.5)",
         "cat": "GOLES",
-        "prob": 75.2,
+        "prob": 75.1,
         "justa": 1.33,
         "cuota_ref": 1.28
       },
@@ -60,7 +60,7 @@
       {
         "nombre": "Menos de 3.5 Goles (Under 3.5)",
         "cat": "GOLES",
-        "prob": 71.3,
+        "prob": 71.4,
         "justa": 1.4,
         "cuota_ref": 1.35
       },
