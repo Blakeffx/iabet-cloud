@@ -1,11 +1,11 @@
 {
   "bankroll_inicial": 100.0,
-  "bankroll_actual": 121.91,
-  "ganados": 51,
+  "bankroll_actual": 124.05,
+  "ganados": 52,
   "perdidos": 24,
-  "win_rate": 68.0,
-  "roi": 8.2,
-  "racha": "3W 🔥",
+  "win_rate": 68.4,
+  "roi": 8.9,
+  "racha": "4W 🔥",
   "historial": [
     {
       "event_id": "401879191",
@@ -15,9 +15,9 @@
       "mercado": "Menos de 9.5 Tiros al Arco",
       "cuota": 1.64,
       "stake": 3.34,
-      "estado": "PENDIENTE",
-      "resultado_final": "-",
-      "profit": 0.0
+      "estado": "GANADO",
+      "resultado_final": "1-2",
+      "profit": 2.14
     },
     {
       "event_id": "401884697",
