@@ -3,7 +3,7 @@
     "event_id": "401879182",
     "partido": "Leeds United vs Everton",
     "liga": "Premier League",
-    "dia_tag": "MAÑANA · 15:00",
+    "dia_tag": "HOY · 15:00",
     "lam_l": 1.44,
     "lam_v": 1.26,
     "casa_ref": "Consenso B2B / ESPN",
@@ -11,29 +11,29 @@
       {
         "nombre": "Gana Local (1)",
         "cat": "1X2",
-        "prob": 41.5,
-        "justa": 2.41,
-        "cuota_ref": 2.3
+        "prob": 41.3,
+        "justa": 2.42,
+        "cuota_ref": 2.31
       },
       {
         "nombre": "Gana Visita (2)",
         "cat": "1X2",
-        "prob": 32.9,
-        "justa": 3.04,
-        "cuota_ref": 2.9
+        "prob": 33.0,
+        "justa": 3.03,
+        "cuota_ref": 2.89
       },
       {
         "nombre": "Local o Empate (1X)",
         "cat": "DOBLE OPORTUNIDAD",
-        "prob": 67.1,
+        "prob": 67.0,
         "justa": 1.49,
         "cuota_ref": 1.42
       },
       {
         "nombre": "Visita o Empate (X2)",
         "cat": "DOBLE OPORTUNIDAD",
-        "prob": 58.5,
-        "justa": 1.71,
+        "prob": 58.7,
+        "justa": 1.7,
         "cuota_ref": 1.62
       },
       {
@@ -46,29 +46,29 @@
       {
         "nombre": "Más de 2.5 Goles (Over 2.5)",
         "cat": "GOLES",
-        "prob": 50.9,
-        "justa": 1.96,
-        "cuota_ref": 1.87
+        "prob": 50.7,
+        "justa": 1.97,
+        "cuota_ref": 1.88
       },
       {
         "nombre": "Menos de 2.5 Goles (Under 2.5)",
         "cat": "GOLES",
-        "prob": 49.1,
-        "justa": 2.04,
-        "cuota_ref": 1.94
+        "prob": 49.3,
+        "justa": 2.03,
+        "cuota_ref": 1.93
       },
       {
         "nombre": "Menos de 3.5 Goles (Under 3.5)",
         "cat": "GOLES",
-        "prob": 71.1,
-        "justa": 1.41,
+        "prob": 71.4,
+        "justa": 1.4,
         "cuota_ref": 1.35
       },
       {
         "nombre": "Ambos Equipos Anotan (Sí)",
         "cat": "BTTS",
-        "prob": 54.8,
-        "justa": 1.82,
+        "prob": 54.7,
+        "justa": 1.83,
         "cuota_ref": 1.88
       },
       {
@@ -98,6 +98,1952 @@
         "prob": 55.0,
         "justa": 1.82,
         "cuota_ref": 1.68
+      }
+    ]
+  },
+  {
+    "event_id": "401878728",
+    "partido": "Brighton & Hove Albion vs Manchester United",
+    "liga": "Premier League",
+    "dia_tag": "MAÑANA · 07:30",
+    "lam_l": 1.28,
+    "lam_v": 1.38,
+    "casa_ref": "Consenso B2B / ESPN",
+    "mercados": [
+      {
+        "nombre": "Gana Local (1)",
+        "cat": "1X2",
+        "prob": 34.8,
+        "justa": 2.87,
+        "cuota_ref": 2.73
+      },
+      {
+        "nombre": "Gana Visita (2)",
+        "cat": "1X2",
+        "prob": 39.2,
+        "justa": 2.55,
+        "cuota_ref": 2.43
+      },
+      {
+        "nombre": "Local o Empate (1X)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 60.8,
+        "justa": 1.64,
+        "cuota_ref": 1.56
+      },
+      {
+        "nombre": "Visita o Empate (X2)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 65.2,
+        "justa": 1.53,
+        "cuota_ref": 1.46
+      },
+      {
+        "nombre": "Más de 1.5 Goles (Over 1.5)",
+        "cat": "GOLES",
+        "prob": 74.5,
+        "justa": 1.34,
+        "cuota_ref": 1.29
+      },
+      {
+        "nombre": "Más de 2.5 Goles (Over 2.5)",
+        "cat": "GOLES",
+        "prob": 49.7,
+        "justa": 2.01,
+        "cuota_ref": 1.92
+      },
+      {
+        "nombre": "Menos de 2.5 Goles (Under 2.5)",
+        "cat": "GOLES",
+        "prob": 50.3,
+        "justa": 1.99,
+        "cuota_ref": 1.89
+      },
+      {
+        "nombre": "Menos de 3.5 Goles (Under 3.5)",
+        "cat": "GOLES",
+        "prob": 72.3,
+        "justa": 1.38,
+        "cuota_ref": 1.33
+      },
+      {
+        "nombre": "Ambos Equipos Anotan (Sí)",
+        "cat": "BTTS",
+        "prob": 54.1,
+        "justa": 1.85,
+        "cuota_ref": 1.91
+      },
+      {
+        "nombre": "Menos de 10.5 Córners (Media: 9.9)",
+        "cat": "CORNERS",
+        "prob": 55.0,
+        "justa": 1.82,
+        "cuota_ref": 1.62
+      },
+      {
+        "nombre": "Más de 9.5 Córners (Media: 9.9)",
+        "cat": "CORNERS",
+        "prob": 54.0,
+        "justa": 1.85,
+        "cuota_ref": 1.66
+      },
+      {
+        "nombre": "Menos de 9.5 Tiros al Arco (Media: 8.8)",
+        "cat": "TIROS AL ARCO",
+        "prob": 42.0,
+        "justa": 2.38,
+        "cuota_ref": 1.64
+      },
+      {
+        "nombre": "Más de 8.5 Tiros al Arco (Media: 8.8)",
+        "cat": "TIROS AL ARCO",
+        "prob": 55.0,
+        "justa": 1.82,
+        "cuota_ref": 1.68
+      }
+    ]
+  },
+  {
+    "event_id": "401879185",
+    "partido": "Arsenal vs Ipswich Town",
+    "liga": "Premier League",
+    "dia_tag": "MAÑANA · 10:00",
+    "lam_l": 1.75,
+    "lam_v": 0.97,
+    "casa_ref": "Consenso B2B / ESPN",
+    "mercados": [
+      {
+        "nombre": "Gana Local (1)",
+        "cat": "1X2",
+        "prob": 55.8,
+        "justa": 1.79,
+        "cuota_ref": 1.71
+      },
+      {
+        "nombre": "Gana Visita (2)",
+        "cat": "1X2",
+        "prob": 20.7,
+        "justa": 4.82,
+        "cuota_ref": 4.59
+      },
+      {
+        "nombre": "Local o Empate (1X)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 79.3,
+        "justa": 1.26,
+        "cuota_ref": 1.2
+      },
+      {
+        "nombre": "Visita o Empate (X2)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 44.2,
+        "justa": 2.26,
+        "cuota_ref": 2.14
+      },
+      {
+        "nombre": "Más de 1.5 Goles (Over 1.5)",
+        "cat": "GOLES",
+        "prob": 75.6,
+        "justa": 1.32,
+        "cuota_ref": 1.27
+      },
+      {
+        "nombre": "Más de 2.5 Goles (Over 2.5)",
+        "cat": "GOLES",
+        "prob": 51.3,
+        "justa": 1.95,
+        "cuota_ref": 1.86
+      },
+      {
+        "nombre": "Menos de 2.5 Goles (Under 2.5)",
+        "cat": "GOLES",
+        "prob": 48.7,
+        "justa": 2.05,
+        "cuota_ref": 1.96
+      },
+      {
+        "nombre": "Menos de 3.5 Goles (Under 3.5)",
+        "cat": "GOLES",
+        "prob": 70.8,
+        "justa": 1.41,
+        "cuota_ref": 1.36
+      },
+      {
+        "nombre": "Ambos Equipos Anotan (Sí)",
+        "cat": "BTTS",
+        "prob": 51.5,
+        "justa": 1.94,
+        "cuota_ref": 2.0
+      }
+    ]
+  },
+  {
+    "event_id": "401879184",
+    "partido": "Brentford vs Crystal Palace",
+    "liga": "Premier League",
+    "dia_tag": "MAÑANA · 10:00",
+    "lam_l": 1.55,
+    "lam_v": 1.09,
+    "casa_ref": "Consenso B2B / ESPN",
+    "mercados": [
+      {
+        "nombre": "Gana Local (1)",
+        "cat": "1X2",
+        "prob": 47.9,
+        "justa": 2.09,
+        "cuota_ref": 1.99
+      },
+      {
+        "nombre": "Gana Visita (2)",
+        "cat": "1X2",
+        "prob": 26.8,
+        "justa": 3.73,
+        "cuota_ref": 3.56
+      },
+      {
+        "nombre": "Local o Empate (1X)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 73.2,
+        "justa": 1.37,
+        "cuota_ref": 1.3
+      },
+      {
+        "nombre": "Visita o Empate (X2)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 52.1,
+        "justa": 1.92,
+        "cuota_ref": 1.82
+      },
+      {
+        "nombre": "Más de 1.5 Goles (Over 1.5)",
+        "cat": "GOLES",
+        "prob": 74.1,
+        "justa": 1.35,
+        "cuota_ref": 1.3
+      },
+      {
+        "nombre": "Más de 2.5 Goles (Over 2.5)",
+        "cat": "GOLES",
+        "prob": 49.3,
+        "justa": 2.03,
+        "cuota_ref": 1.93
+      },
+      {
+        "nombre": "Menos de 2.5 Goles (Under 2.5)",
+        "cat": "GOLES",
+        "prob": 50.7,
+        "justa": 1.97,
+        "cuota_ref": 1.88
+      },
+      {
+        "nombre": "Menos de 3.5 Goles (Under 3.5)",
+        "cat": "GOLES",
+        "prob": 72.6,
+        "justa": 1.38,
+        "cuota_ref": 1.32
+      },
+      {
+        "nombre": "Ambos Equipos Anotan (Sí)",
+        "cat": "BTTS",
+        "prob": 52.5,
+        "justa": 1.91,
+        "cuota_ref": 1.96
+      },
+      {
+        "nombre": "Menos de 10.5 Córners (Media: 10.1)",
+        "cat": "CORNERS",
+        "prob": 42.0,
+        "justa": 2.38,
+        "cuota_ref": 1.62
+      },
+      {
+        "nombre": "Más de 9.5 Córners (Media: 10.1)",
+        "cat": "CORNERS",
+        "prob": 54.0,
+        "justa": 1.85,
+        "cuota_ref": 1.66
+      },
+      {
+        "nombre": "Menos de 9.5 Tiros al Arco (Media: 8.1)",
+        "cat": "TIROS AL ARCO",
+        "prob": 54.0,
+        "justa": 1.85,
+        "cuota_ref": 1.64
+      },
+      {
+        "nombre": "Más de 8.5 Tiros al Arco (Media: 8.1)",
+        "cat": "TIROS AL ARCO",
+        "prob": 42.0,
+        "justa": 2.38,
+        "cuota_ref": 1.68
+      }
+    ]
+  },
+  {
+    "event_id": "401879181",
+    "partido": "Liverpool vs Coventry City",
+    "liga": "Premier League",
+    "dia_tag": "MAÑANA · 10:00",
+    "lam_l": 1.62,
+    "lam_v": 1.23,
+    "casa_ref": "Consenso B2B / ESPN",
+    "mercados": [
+      {
+        "nombre": "Gana Local (1)",
+        "cat": "1X2",
+        "prob": 46.3,
+        "justa": 2.16,
+        "cuota_ref": 2.06
+      },
+      {
+        "nombre": "Gana Visita (2)",
+        "cat": "1X2",
+        "prob": 29.1,
+        "justa": 3.43,
+        "cuota_ref": 3.27
+      },
+      {
+        "nombre": "Local o Empate (1X)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 70.9,
+        "justa": 1.41,
+        "cuota_ref": 1.34
+      },
+      {
+        "nombre": "Visita o Empate (X2)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 53.7,
+        "justa": 1.86,
+        "cuota_ref": 1.77
+      },
+      {
+        "nombre": "Más de 1.5 Goles (Over 1.5)",
+        "cat": "GOLES",
+        "prob": 77.9,
+        "justa": 1.28,
+        "cuota_ref": 1.23
+      },
+      {
+        "nombre": "Más de 2.5 Goles (Over 2.5)",
+        "cat": "GOLES",
+        "prob": 54.4,
+        "justa": 1.84,
+        "cuota_ref": 1.75
+      },
+      {
+        "nombre": "Menos de 2.5 Goles (Under 2.5)",
+        "cat": "GOLES",
+        "prob": 45.6,
+        "justa": 2.19,
+        "cuota_ref": 2.09
+      },
+      {
+        "nombre": "Menos de 3.5 Goles (Under 3.5)",
+        "cat": "GOLES",
+        "prob": 67.9,
+        "justa": 1.47,
+        "cuota_ref": 1.42
+      },
+      {
+        "nombre": "Ambos Equipos Anotan (Sí)",
+        "cat": "BTTS",
+        "prob": 56.9,
+        "justa": 1.76,
+        "cuota_ref": 1.81
+      }
+    ]
+  },
+  {
+    "event_id": "401879179",
+    "partido": "Nottingham Forest vs Fulham",
+    "liga": "Premier League",
+    "dia_tag": "MAÑANA · 10:00",
+    "lam_l": 1.47,
+    "lam_v": 1.07,
+    "casa_ref": "Consenso B2B / ESPN",
+    "mercados": [
+      {
+        "nombre": "Gana Local (1)",
+        "cat": "1X2",
+        "prob": 46.4,
+        "justa": 2.15,
+        "cuota_ref": 2.05
+      },
+      {
+        "nombre": "Gana Visita (2)",
+        "cat": "1X2",
+        "prob": 27.5,
+        "justa": 3.64,
+        "cuota_ref": 3.47
+      },
+      {
+        "nombre": "Local o Empate (1X)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 72.5,
+        "justa": 1.38,
+        "cuota_ref": 1.31
+      },
+      {
+        "nombre": "Visita o Empate (X2)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 53.6,
+        "justa": 1.87,
+        "cuota_ref": 1.77
+      },
+      {
+        "nombre": "Más de 1.5 Goles (Over 1.5)",
+        "cat": "GOLES",
+        "prob": 72.1,
+        "justa": 1.39,
+        "cuota_ref": 1.33
+      },
+      {
+        "nombre": "Más de 2.5 Goles (Over 2.5)",
+        "cat": "GOLES",
+        "prob": 46.7,
+        "justa": 2.14,
+        "cuota_ref": 2.04
+      },
+      {
+        "nombre": "Menos de 2.5 Goles (Under 2.5)",
+        "cat": "GOLES",
+        "prob": 53.3,
+        "justa": 1.88,
+        "cuota_ref": 1.79
+      },
+      {
+        "nombre": "Menos de 3.5 Goles (Under 3.5)",
+        "cat": "GOLES",
+        "prob": 74.9,
+        "justa": 1.34,
+        "cuota_ref": 1.28
+      },
+      {
+        "nombre": "Ambos Equipos Anotan (Sí)",
+        "cat": "BTTS",
+        "prob": 50.6,
+        "justa": 1.98,
+        "cuota_ref": 2.04
+      },
+      {
+        "nombre": "Menos de 10.5 Córners (Media: 10.5)",
+        "cat": "CORNERS",
+        "prob": 42.0,
+        "justa": 2.38,
+        "cuota_ref": 1.62
+      },
+      {
+        "nombre": "Más de 9.5 Córners (Media: 10.5)",
+        "cat": "CORNERS",
+        "prob": 54.0,
+        "justa": 1.85,
+        "cuota_ref": 1.66
+      },
+      {
+        "nombre": "Menos de 9.5 Tiros al Arco (Media: 7.9)",
+        "cat": "TIROS AL ARCO",
+        "prob": 54.0,
+        "justa": 1.85,
+        "cuota_ref": 1.64
+      },
+      {
+        "nombre": "Más de 8.5 Tiros al Arco (Media: 7.9)",
+        "cat": "TIROS AL ARCO",
+        "prob": 42.0,
+        "justa": 2.38,
+        "cuota_ref": 1.68
+      }
+    ]
+  },
+  {
+    "event_id": "401879178",
+    "partido": "Sunderland vs Hull City",
+    "liga": "Premier League",
+    "dia_tag": "MAÑANA · 10:00",
+    "lam_l": 1.33,
+    "lam_v": 1.31,
+    "casa_ref": "Consenso B2B / ESPN",
+    "mercados": [
+      {
+        "nombre": "Gana Local (1)",
+        "cat": "1X2",
+        "prob": 37.4,
+        "justa": 2.67,
+        "cuota_ref": 2.54
+      },
+      {
+        "nombre": "Gana Visita (2)",
+        "cat": "1X2",
+        "prob": 36.4,
+        "justa": 2.75,
+        "cuota_ref": 2.62
+      },
+      {
+        "nombre": "Local o Empate (1X)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 63.6,
+        "justa": 1.57,
+        "cuota_ref": 1.49
+      },
+      {
+        "nombre": "Visita o Empate (X2)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 62.6,
+        "justa": 1.6,
+        "cuota_ref": 1.52
+      },
+      {
+        "nombre": "Más de 1.5 Goles (Over 1.5)",
+        "cat": "GOLES",
+        "prob": 73.9,
+        "justa": 1.35,
+        "cuota_ref": 1.3
+      },
+      {
+        "nombre": "Más de 2.5 Goles (Over 2.5)",
+        "cat": "GOLES",
+        "prob": 49.0,
+        "justa": 2.04,
+        "cuota_ref": 1.94
+      },
+      {
+        "nombre": "Menos de 2.5 Goles (Under 2.5)",
+        "cat": "GOLES",
+        "prob": 51.0,
+        "justa": 1.96,
+        "cuota_ref": 1.87
+      },
+      {
+        "nombre": "Menos de 3.5 Goles (Under 3.5)",
+        "cat": "GOLES",
+        "prob": 72.9,
+        "justa": 1.37,
+        "cuota_ref": 1.32
+      },
+      {
+        "nombre": "Ambos Equipos Anotan (Sí)",
+        "cat": "BTTS",
+        "prob": 53.6,
+        "justa": 1.86,
+        "cuota_ref": 1.92
+      }
+    ]
+  },
+  {
+    "event_id": "401878729",
+    "partido": "AFC Bournemouth vs Aston Villa",
+    "liga": "Premier League",
+    "dia_tag": "MAÑANA · 12:30",
+    "lam_l": 1.63,
+    "lam_v": 1.14,
+    "casa_ref": "Consenso B2B / ESPN",
+    "mercados": [
+      {
+        "nombre": "Gana Local (1)",
+        "cat": "1X2",
+        "prob": 48.9,
+        "justa": 2.05,
+        "cuota_ref": 1.95
+      },
+      {
+        "nombre": "Gana Visita (2)",
+        "cat": "1X2",
+        "prob": 26.6,
+        "justa": 3.76,
+        "cuota_ref": 3.58
+      },
+      {
+        "nombre": "Local o Empate (1X)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 73.4,
+        "justa": 1.36,
+        "cuota_ref": 1.29
+      },
+      {
+        "nombre": "Visita o Empate (X2)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 51.1,
+        "justa": 1.96,
+        "cuota_ref": 1.86
+      },
+      {
+        "nombre": "Más de 1.5 Goles (Over 1.5)",
+        "cat": "GOLES",
+        "prob": 76.4,
+        "justa": 1.31,
+        "cuota_ref": 1.26
+      },
+      {
+        "nombre": "Más de 2.5 Goles (Over 2.5)",
+        "cat": "GOLES",
+        "prob": 52.4,
+        "justa": 1.91,
+        "cuota_ref": 1.82
+      },
+      {
+        "nombre": "Menos de 2.5 Goles (Under 2.5)",
+        "cat": "GOLES",
+        "prob": 47.6,
+        "justa": 2.1,
+        "cuota_ref": 2.0
+      },
+      {
+        "nombre": "Menos de 3.5 Goles (Under 3.5)",
+        "cat": "GOLES",
+        "prob": 69.9,
+        "justa": 1.43,
+        "cuota_ref": 1.38
+      },
+      {
+        "nombre": "Ambos Equipos Anotan (Sí)",
+        "cat": "BTTS",
+        "prob": 54.7,
+        "justa": 1.83,
+        "cuota_ref": 1.89
+      },
+      {
+        "nombre": "Menos de 10.5 Córners (Media: 10.9)",
+        "cat": "CORNERS",
+        "prob": 42.0,
+        "justa": 2.38,
+        "cuota_ref": 1.62
+      },
+      {
+        "nombre": "Más de 9.5 Córners (Media: 10.9)",
+        "cat": "CORNERS",
+        "prob": 54.0,
+        "justa": 1.85,
+        "cuota_ref": 1.66
+      },
+      {
+        "nombre": "Menos de 9.5 Tiros al Arco (Media: 8.7)",
+        "cat": "TIROS AL ARCO",
+        "prob": 54.0,
+        "justa": 1.85,
+        "cuota_ref": 1.64
+      },
+      {
+        "nombre": "Más de 8.5 Tiros al Arco (Media: 8.7)",
+        "cat": "TIROS AL ARCO",
+        "prob": 55.0,
+        "justa": 1.82,
+        "cuota_ref": 1.68
+      }
+    ]
+  },
+  {
+    "event_id": "401882750",
+    "partido": "Rayo Vallecano vs Atlético Madrid",
+    "liga": "LaLiga España",
+    "dia_tag": "MAÑANA · 08:00",
+    "lam_l": 1.47,
+    "lam_v": 1.23,
+    "casa_ref": "Consenso B2B / ESPN",
+    "mercados": [
+      {
+        "nombre": "Gana Local (1)",
+        "cat": "1X2",
+        "prob": 42.6,
+        "justa": 2.35,
+        "cuota_ref": 2.24
+      },
+      {
+        "nombre": "Gana Visita (2)",
+        "cat": "1X2",
+        "prob": 31.8,
+        "justa": 3.14,
+        "cuota_ref": 2.99
+      },
+      {
+        "nombre": "Local o Empate (1X)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 68.2,
+        "justa": 1.47,
+        "cuota_ref": 1.39
+      },
+      {
+        "nombre": "Visita o Empate (X2)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 57.4,
+        "justa": 1.74,
+        "cuota_ref": 1.65
+      },
+      {
+        "nombre": "Más de 1.5 Goles (Over 1.5)",
+        "cat": "GOLES",
+        "prob": 75.2,
+        "justa": 1.33,
+        "cuota_ref": 1.28
+      },
+      {
+        "nombre": "Más de 2.5 Goles (Over 2.5)",
+        "cat": "GOLES",
+        "prob": 50.8,
+        "justa": 1.97,
+        "cuota_ref": 1.88
+      },
+      {
+        "nombre": "Menos de 2.5 Goles (Under 2.5)",
+        "cat": "GOLES",
+        "prob": 49.2,
+        "justa": 2.03,
+        "cuota_ref": 1.94
+      },
+      {
+        "nombre": "Menos de 3.5 Goles (Under 3.5)",
+        "cat": "GOLES",
+        "prob": 71.2,
+        "justa": 1.4,
+        "cuota_ref": 1.35
+      },
+      {
+        "nombre": "Ambos Equipos Anotan (Sí)",
+        "cat": "BTTS",
+        "prob": 54.6,
+        "justa": 1.83,
+        "cuota_ref": 1.89
+      },
+      {
+        "nombre": "Menos de 10.5 Córners (Media: 11.0)",
+        "cat": "CORNERS",
+        "prob": 42.0,
+        "justa": 2.38,
+        "cuota_ref": 1.62
+      },
+      {
+        "nombre": "Más de 9.5 Córners (Media: 11.0)",
+        "cat": "CORNERS",
+        "prob": 54.0,
+        "justa": 1.85,
+        "cuota_ref": 1.66
+      },
+      {
+        "nombre": "Menos de 9.5 Tiros al Arco (Media: 9.3)",
+        "cat": "TIROS AL ARCO",
+        "prob": 42.0,
+        "justa": 2.38,
+        "cuota_ref": 1.64
+      },
+      {
+        "nombre": "Más de 8.5 Tiros al Arco (Media: 9.3)",
+        "cat": "TIROS AL ARCO",
+        "prob": 55.0,
+        "justa": 1.82,
+        "cuota_ref": 1.68
+      }
+    ]
+  },
+  {
+    "event_id": "401882753",
+    "partido": "Levante vs Valencia",
+    "liga": "LaLiga España",
+    "dia_tag": "MAÑANA · 10:15",
+    "lam_l": 1.36,
+    "lam_v": 1.42,
+    "casa_ref": "Consenso B2B / ESPN",
+    "mercados": [
+      {
+        "nombre": "Gana Local (1)",
+        "cat": "1X2",
+        "prob": 36.0,
+        "justa": 2.78,
+        "cuota_ref": 2.65
+      },
+      {
+        "nombre": "Gana Visita (2)",
+        "cat": "1X2",
+        "prob": 38.7,
+        "justa": 2.58,
+        "cuota_ref": 2.46
+      },
+      {
+        "nombre": "Local o Empate (1X)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 61.3,
+        "justa": 1.63,
+        "cuota_ref": 1.55
+      },
+      {
+        "nombre": "Visita o Empate (X2)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 64.0,
+        "justa": 1.56,
+        "cuota_ref": 1.48
+      },
+      {
+        "nombre": "Más de 1.5 Goles (Over 1.5)",
+        "cat": "GOLES",
+        "prob": 76.8,
+        "justa": 1.3,
+        "cuota_ref": 1.25
+      },
+      {
+        "nombre": "Más de 2.5 Goles (Over 2.5)",
+        "cat": "GOLES",
+        "prob": 52.9,
+        "justa": 1.89,
+        "cuota_ref": 1.8
+      },
+      {
+        "nombre": "Menos de 2.5 Goles (Under 2.5)",
+        "cat": "GOLES",
+        "prob": 47.1,
+        "justa": 2.12,
+        "cuota_ref": 2.02
+      },
+      {
+        "nombre": "Menos de 3.5 Goles (Under 3.5)",
+        "cat": "GOLES",
+        "prob": 69.4,
+        "justa": 1.44,
+        "cuota_ref": 1.39
+      },
+      {
+        "nombre": "Ambos Equipos Anotan (Sí)",
+        "cat": "BTTS",
+        "prob": 56.6,
+        "justa": 1.77,
+        "cuota_ref": 1.82
+      },
+      {
+        "nombre": "Menos de 10.5 Córners (Media: 9.9)",
+        "cat": "CORNERS",
+        "prob": 55.0,
+        "justa": 1.82,
+        "cuota_ref": 1.62
+      },
+      {
+        "nombre": "Más de 9.5 Córners (Media: 9.9)",
+        "cat": "CORNERS",
+        "prob": 54.0,
+        "justa": 1.85,
+        "cuota_ref": 1.66
+      },
+      {
+        "nombre": "Menos de 9.5 Tiros al Arco (Media: 8.2)",
+        "cat": "TIROS AL ARCO",
+        "prob": 54.0,
+        "justa": 1.85,
+        "cuota_ref": 1.64
+      },
+      {
+        "nombre": "Más de 8.5 Tiros al Arco (Media: 8.2)",
+        "cat": "TIROS AL ARCO",
+        "prob": 42.0,
+        "justa": 2.38,
+        "cuota_ref": 1.68
+      }
+    ]
+  },
+  {
+    "event_id": "401882748",
+    "partido": "Real Sociedad vs Osasuna",
+    "liga": "LaLiga España",
+    "dia_tag": "MAÑANA · 12:30",
+    "lam_l": 1.77,
+    "lam_v": 1.45,
+    "casa_ref": "Consenso B2B / ESPN",
+    "mercados": [
+      {
+        "nombre": "Gana Local (1)",
+        "cat": "1X2",
+        "prob": 45.2,
+        "justa": 2.21,
+        "cuota_ref": 2.11
+      },
+      {
+        "nombre": "Gana Visita (2)",
+        "cat": "1X2",
+        "prob": 31.7,
+        "justa": 3.15,
+        "cuota_ref": 3.0
+      },
+      {
+        "nombre": "Local o Empate (1X)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 68.3,
+        "justa": 1.46,
+        "cuota_ref": 1.39
+      },
+      {
+        "nombre": "Visita o Empate (X2)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 54.8,
+        "justa": 1.82,
+        "cuota_ref": 1.73
+      },
+      {
+        "nombre": "Más de 1.5 Goles (Over 1.5)",
+        "cat": "GOLES",
+        "prob": 83.1,
+        "justa": 1.2,
+        "cuota_ref": 1.16
+      },
+      {
+        "nombre": "Más de 2.5 Goles (Over 2.5)",
+        "cat": "GOLES",
+        "prob": 62.3,
+        "justa": 1.61,
+        "cuota_ref": 1.53
+      },
+      {
+        "nombre": "Menos de 2.5 Goles (Under 2.5)",
+        "cat": "GOLES",
+        "prob": 37.7,
+        "justa": 2.65,
+        "cuota_ref": 2.52
+      },
+      {
+        "nombre": "Menos de 3.5 Goles (Under 3.5)",
+        "cat": "GOLES",
+        "prob": 60.0,
+        "justa": 1.67,
+        "cuota_ref": 1.6
+      },
+      {
+        "nombre": "Ambos Equipos Anotan (Sí)",
+        "cat": "BTTS",
+        "prob": 63.4,
+        "justa": 1.58,
+        "cuota_ref": 1.63
+      },
+      {
+        "nombre": "Menos de 10.5 Córners (Media: 9.3)",
+        "cat": "CORNERS",
+        "prob": 55.0,
+        "justa": 1.82,
+        "cuota_ref": 1.62
+      },
+      {
+        "nombre": "Más de 9.5 Córners (Media: 9.3)",
+        "cat": "CORNERS",
+        "prob": 40.0,
+        "justa": 2.5,
+        "cuota_ref": 1.66
+      },
+      {
+        "nombre": "Menos de 9.5 Tiros al Arco (Media: 9.0)",
+        "cat": "TIROS AL ARCO",
+        "prob": 42.0,
+        "justa": 2.38,
+        "cuota_ref": 1.64
+      },
+      {
+        "nombre": "Más de 8.5 Tiros al Arco (Media: 9.0)",
+        "cat": "TIROS AL ARCO",
+        "prob": 55.0,
+        "justa": 1.82,
+        "cuota_ref": 1.68
+      }
+    ]
+  },
+  {
+    "event_id": "401882754",
+    "partido": "Espanyol vs Barcelona",
+    "liga": "LaLiga España",
+    "dia_tag": "MAÑANA · 15:00",
+    "lam_l": 0.99,
+    "lam_v": 1.9,
+    "casa_ref": "Consenso B2B / ESPN",
+    "mercados": [
+      {
+        "nombre": "Gana Local (1)",
+        "cat": "1X2",
+        "prob": 19.3,
+        "justa": 5.18,
+        "cuota_ref": 4.94
+      },
+      {
+        "nombre": "Gana Visita (2)",
+        "cat": "1X2",
+        "prob": 58.6,
+        "justa": 1.71,
+        "cuota_ref": 1.62
+      },
+      {
+        "nombre": "Local o Empate (1X)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 41.4,
+        "justa": 2.42,
+        "cuota_ref": 2.29
+      },
+      {
+        "nombre": "Visita o Empate (X2)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 80.7,
+        "justa": 1.24,
+        "cuota_ref": 1.17
+      },
+      {
+        "nombre": "Más de 1.5 Goles (Over 1.5)",
+        "cat": "GOLES",
+        "prob": 78.3,
+        "justa": 1.28,
+        "cuota_ref": 1.23
+      },
+      {
+        "nombre": "Más de 2.5 Goles (Over 2.5)",
+        "cat": "GOLES",
+        "prob": 55.2,
+        "justa": 1.81,
+        "cuota_ref": 1.72
+      },
+      {
+        "nombre": "Menos de 2.5 Goles (Under 2.5)",
+        "cat": "GOLES",
+        "prob": 44.8,
+        "justa": 2.23,
+        "cuota_ref": 2.13
+      },
+      {
+        "nombre": "Menos de 3.5 Goles (Under 3.5)",
+        "cat": "GOLES",
+        "prob": 67.2,
+        "justa": 1.49,
+        "cuota_ref": 1.43
+      },
+      {
+        "nombre": "Ambos Equipos Anotan (Sí)",
+        "cat": "BTTS",
+        "prob": 53.4,
+        "justa": 1.87,
+        "cuota_ref": 1.93
+      },
+      {
+        "nombre": "Menos de 10.5 Córners (Media: 10.4)",
+        "cat": "CORNERS",
+        "prob": 42.0,
+        "justa": 2.38,
+        "cuota_ref": 1.62
+      },
+      {
+        "nombre": "Más de 9.5 Córners (Media: 10.4)",
+        "cat": "CORNERS",
+        "prob": 54.0,
+        "justa": 1.85,
+        "cuota_ref": 1.66
+      },
+      {
+        "nombre": "Menos de 9.5 Tiros al Arco (Media: 9.6)",
+        "cat": "TIROS AL ARCO",
+        "prob": 42.0,
+        "justa": 2.38,
+        "cuota_ref": 1.64
+      },
+      {
+        "nombre": "Más de 8.5 Tiros al Arco (Media: 9.6)",
+        "cat": "TIROS AL ARCO",
+        "prob": 55.0,
+        "justa": 1.82,
+        "cuota_ref": 1.68
+      }
+    ]
+  },
+  {
+    "event_id": "401875057",
+    "partido": "Cagliari vs Genoa",
+    "liga": "Serie A Italia",
+    "dia_tag": "MAÑANA · 06:30",
+    "lam_l": 1.18,
+    "lam_v": 1.21,
+    "casa_ref": "Consenso B2B / ESPN",
+    "mercados": [
+      {
+        "nombre": "Gana Local (1)",
+        "cat": "1X2",
+        "prob": 35.3,
+        "justa": 2.83,
+        "cuota_ref": 2.7
+      },
+      {
+        "nombre": "Gana Visita (2)",
+        "cat": "1X2",
+        "prob": 37.0,
+        "justa": 2.71,
+        "cuota_ref": 2.58
+      },
+      {
+        "nombre": "Local o Empate (1X)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 63.0,
+        "justa": 1.59,
+        "cuota_ref": 1.5
+      },
+      {
+        "nombre": "Visita o Empate (X2)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 64.7,
+        "justa": 1.55,
+        "cuota_ref": 1.47
+      },
+      {
+        "nombre": "Más de 1.5 Goles (Over 1.5)",
+        "cat": "GOLES",
+        "prob": 68.8,
+        "justa": 1.45,
+        "cuota_ref": 1.4
+      },
+      {
+        "nombre": "Más de 2.5 Goles (Over 2.5)",
+        "cat": "GOLES",
+        "prob": 42.7,
+        "justa": 2.34,
+        "cuota_ref": 2.23
+      },
+      {
+        "nombre": "Menos de 2.5 Goles (Under 2.5)",
+        "cat": "GOLES",
+        "prob": 57.3,
+        "justa": 1.74,
+        "cuota_ref": 1.66
+      },
+      {
+        "nombre": "Menos de 3.5 Goles (Under 3.5)",
+        "cat": "GOLES",
+        "prob": 78.2,
+        "justa": 1.28,
+        "cuota_ref": 1.23
+      },
+      {
+        "nombre": "Ambos Equipos Anotan (Sí)",
+        "cat": "BTTS",
+        "prob": 48.5,
+        "justa": 2.06,
+        "cuota_ref": 2.12
+      },
+      {
+        "nombre": "Menos de 10.5 Córners (Media: 8.8)",
+        "cat": "CORNERS",
+        "prob": 68.5,
+        "justa": 1.46,
+        "cuota_ref": 1.62
+      },
+      {
+        "nombre": "Más de 9.5 Córners (Media: 8.8)",
+        "cat": "CORNERS",
+        "prob": 40.0,
+        "justa": 2.5,
+        "cuota_ref": 1.66
+      },
+      {
+        "nombre": "Menos de 9.5 Tiros al Arco (Media: 7.7)",
+        "cat": "TIROS AL ARCO",
+        "prob": 54.0,
+        "justa": 1.85,
+        "cuota_ref": 1.64
+      },
+      {
+        "nombre": "Más de 8.5 Tiros al Arco (Media: 7.7)",
+        "cat": "TIROS AL ARCO",
+        "prob": 42.0,
+        "justa": 2.38,
+        "cuota_ref": 1.68
+      }
+    ]
+  },
+  {
+    "event_id": "401875014",
+    "partido": "Fiorentina vs Lazio",
+    "liga": "Serie A Italia",
+    "dia_tag": "MAÑANA · 09:00",
+    "lam_l": 1.31,
+    "lam_v": 1.07,
+    "casa_ref": "Consenso B2B / ESPN",
+    "mercados": [
+      {
+        "nombre": "Gana Local (1)",
+        "cat": "1X2",
+        "prob": 42.1,
+        "justa": 2.37,
+        "cuota_ref": 2.26
+      },
+      {
+        "nombre": "Gana Visita (2)",
+        "cat": "1X2",
+        "prob": 30.4,
+        "justa": 3.29,
+        "cuota_ref": 3.14
+      },
+      {
+        "nombre": "Local o Empate (1X)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 69.6,
+        "justa": 1.44,
+        "cuota_ref": 1.36
+      },
+      {
+        "nombre": "Visita o Empate (X2)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 57.9,
+        "justa": 1.73,
+        "cuota_ref": 1.64
+      },
+      {
+        "nombre": "Más de 1.5 Goles (Over 1.5)",
+        "cat": "GOLES",
+        "prob": 68.7,
+        "justa": 1.46,
+        "cuota_ref": 1.4
+      },
+      {
+        "nombre": "Más de 2.5 Goles (Over 2.5)",
+        "cat": "GOLES",
+        "prob": 42.5,
+        "justa": 2.35,
+        "cuota_ref": 2.24
+      },
+      {
+        "nombre": "Menos de 2.5 Goles (Under 2.5)",
+        "cat": "GOLES",
+        "prob": 57.5,
+        "justa": 1.74,
+        "cuota_ref": 1.66
+      },
+      {
+        "nombre": "Menos de 3.5 Goles (Under 3.5)",
+        "cat": "GOLES",
+        "prob": 78.3,
+        "justa": 1.28,
+        "cuota_ref": 1.23
+      },
+      {
+        "nombre": "Ambos Equipos Anotan (Sí)",
+        "cat": "BTTS",
+        "prob": 48.0,
+        "justa": 2.08,
+        "cuota_ref": 2.15
+      },
+      {
+        "nombre": "Menos de 10.5 Córners (Media: 8.5)",
+        "cat": "CORNERS",
+        "prob": 68.5,
+        "justa": 1.46,
+        "cuota_ref": 1.62
+      },
+      {
+        "nombre": "Más de 9.5 Córners (Media: 8.5)",
+        "cat": "CORNERS",
+        "prob": 40.0,
+        "justa": 2.5,
+        "cuota_ref": 1.66
+      },
+      {
+        "nombre": "Menos de 9.5 Tiros al Arco (Media: 8.3)",
+        "cat": "TIROS AL ARCO",
+        "prob": 54.0,
+        "justa": 1.85,
+        "cuota_ref": 1.64
+      },
+      {
+        "nombre": "Más de 8.5 Tiros al Arco (Media: 8.3)",
+        "cat": "TIROS AL ARCO",
+        "prob": 42.0,
+        "justa": 2.38,
+        "cuota_ref": 1.68
+      }
+    ]
+  },
+  {
+    "event_id": "401875042",
+    "partido": "Torino vs Venezia",
+    "liga": "Serie A Italia",
+    "dia_tag": "MAÑANA · 09:00",
+    "lam_l": 1.38,
+    "lam_v": 1.42,
+    "casa_ref": "Consenso B2B / ESPN",
+    "mercados": [
+      {
+        "nombre": "Gana Local (1)",
+        "cat": "1X2",
+        "prob": 36.4,
+        "justa": 2.75,
+        "cuota_ref": 2.62
+      },
+      {
+        "nombre": "Gana Visita (2)",
+        "cat": "1X2",
+        "prob": 38.3,
+        "justa": 2.61,
+        "cuota_ref": 2.48
+      },
+      {
+        "nombre": "Local o Empate (1X)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 61.7,
+        "justa": 1.62,
+        "cuota_ref": 1.54
+      },
+      {
+        "nombre": "Visita o Empate (X2)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 63.6,
+        "justa": 1.57,
+        "cuota_ref": 1.49
+      },
+      {
+        "nombre": "Más de 1.5 Goles (Over 1.5)",
+        "cat": "GOLES",
+        "prob": 76.9,
+        "justa": 1.3,
+        "cuota_ref": 1.25
+      },
+      {
+        "nombre": "Más de 2.5 Goles (Over 2.5)",
+        "cat": "GOLES",
+        "prob": 53.1,
+        "justa": 1.88,
+        "cuota_ref": 1.79
+      },
+      {
+        "nombre": "Menos de 2.5 Goles (Under 2.5)",
+        "cat": "GOLES",
+        "prob": 46.9,
+        "justa": 2.13,
+        "cuota_ref": 2.03
+      },
+      {
+        "nombre": "Menos de 3.5 Goles (Under 3.5)",
+        "cat": "GOLES",
+        "prob": 69.1,
+        "justa": 1.45,
+        "cuota_ref": 1.39
+      },
+      {
+        "nombre": "Ambos Equipos Anotan (Sí)",
+        "cat": "BTTS",
+        "prob": 56.8,
+        "justa": 1.76,
+        "cuota_ref": 1.82
+      }
+    ]
+  },
+  {
+    "event_id": "401875076",
+    "partido": "AS Roma vs Frosinone",
+    "liga": "Serie A Italia",
+    "dia_tag": "MAÑANA · 12:00",
+    "lam_l": 1.78,
+    "lam_v": 1.04,
+    "casa_ref": "Consenso B2B / ESPN",
+    "mercados": [
+      {
+        "nombre": "Gana Local (1)",
+        "cat": "1X2",
+        "prob": 54.6,
+        "justa": 1.83,
+        "cuota_ref": 1.74
+      },
+      {
+        "nombre": "Gana Visita (2)",
+        "cat": "1X2",
+        "prob": 22.1,
+        "justa": 4.51,
+        "cuota_ref": 4.3
+      },
+      {
+        "nombre": "Local o Empate (1X)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 77.9,
+        "justa": 1.28,
+        "cuota_ref": 1.22
+      },
+      {
+        "nombre": "Visita o Empate (X2)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 45.4,
+        "justa": 2.2,
+        "cuota_ref": 2.09
+      },
+      {
+        "nombre": "Más de 1.5 Goles (Over 1.5)",
+        "cat": "GOLES",
+        "prob": 77.3,
+        "justa": 1.29,
+        "cuota_ref": 1.24
+      },
+      {
+        "nombre": "Más de 2.5 Goles (Over 2.5)",
+        "cat": "GOLES",
+        "prob": 53.7,
+        "justa": 1.86,
+        "cuota_ref": 1.77
+      },
+      {
+        "nombre": "Menos de 2.5 Goles (Under 2.5)",
+        "cat": "GOLES",
+        "prob": 46.3,
+        "justa": 2.16,
+        "cuota_ref": 2.06
+      },
+      {
+        "nombre": "Menos de 3.5 Goles (Under 3.5)",
+        "cat": "GOLES",
+        "prob": 68.6,
+        "justa": 1.46,
+        "cuota_ref": 1.4
+      },
+      {
+        "nombre": "Ambos Equipos Anotan (Sí)",
+        "cat": "BTTS",
+        "prob": 53.9,
+        "justa": 1.86,
+        "cuota_ref": 1.91
+      }
+    ]
+  },
+  {
+    "event_id": "401874986",
+    "partido": "Monza vs AC Milan",
+    "liga": "Serie A Italia",
+    "dia_tag": "MAÑANA · 14:45",
+    "lam_l": 1.35,
+    "lam_v": 1.13,
+    "casa_ref": "Consenso B2B / ESPN",
+    "mercados": [
+      {
+        "nombre": "Gana Local (1)",
+        "cat": "1X2",
+        "prob": 41.9,
+        "justa": 2.39,
+        "cuota_ref": 2.27
+      },
+      {
+        "nombre": "Gana Visita (2)",
+        "cat": "1X2",
+        "prob": 31.3,
+        "justa": 3.19,
+        "cuota_ref": 3.04
+      },
+      {
+        "nombre": "Local o Empate (1X)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 68.7,
+        "justa": 1.46,
+        "cuota_ref": 1.38
+      },
+      {
+        "nombre": "Visita o Empate (X2)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 58.1,
+        "justa": 1.72,
+        "cuota_ref": 1.63
+      },
+      {
+        "nombre": "Más de 1.5 Goles (Over 1.5)",
+        "cat": "GOLES",
+        "prob": 70.9,
+        "justa": 1.41,
+        "cuota_ref": 1.36
+      },
+      {
+        "nombre": "Más de 2.5 Goles (Over 2.5)",
+        "cat": "GOLES",
+        "prob": 45.2,
+        "justa": 2.21,
+        "cuota_ref": 2.11
+      },
+      {
+        "nombre": "Menos de 2.5 Goles (Under 2.5)",
+        "cat": "GOLES",
+        "prob": 54.8,
+        "justa": 1.82,
+        "cuota_ref": 1.74
+      },
+      {
+        "nombre": "Menos de 3.5 Goles (Under 3.5)",
+        "cat": "GOLES",
+        "prob": 76.1,
+        "justa": 1.31,
+        "cuota_ref": 1.26
+      },
+      {
+        "nombre": "Ambos Equipos Anotan (Sí)",
+        "cat": "BTTS",
+        "prob": 50.2,
+        "justa": 1.99,
+        "cuota_ref": 2.05
+      }
+    ]
+  },
+  {
+    "event_id": "401876367",
+    "partido": "Brest vs Marseille",
+    "liga": "Ligue 1 Francia",
+    "dia_tag": "MAÑANA · 11:00",
+    "lam_l": 1.47,
+    "lam_v": 1.4,
+    "casa_ref": "Consenso B2B / ESPN",
+    "mercados": [
+      {
+        "nombre": "Gana Local (1)",
+        "cat": "1X2",
+        "prob": 39.2,
+        "justa": 2.55,
+        "cuota_ref": 2.43
+      },
+      {
+        "nombre": "Gana Visita (2)",
+        "cat": "1X2",
+        "prob": 35.9,
+        "justa": 2.79,
+        "cuota_ref": 2.65
+      },
+      {
+        "nombre": "Local o Empate (1X)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 64.1,
+        "justa": 1.56,
+        "cuota_ref": 1.48
+      },
+      {
+        "nombre": "Visita o Empate (X2)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 60.8,
+        "justa": 1.64,
+        "cuota_ref": 1.56
+      },
+      {
+        "nombre": "Más de 1.5 Goles (Over 1.5)",
+        "cat": "GOLES",
+        "prob": 78.1,
+        "justa": 1.28,
+        "cuota_ref": 1.23
+      },
+      {
+        "nombre": "Más de 2.5 Goles (Over 2.5)",
+        "cat": "GOLES",
+        "prob": 54.8,
+        "justa": 1.83,
+        "cuota_ref": 1.74
+      },
+      {
+        "nombre": "Menos de 2.5 Goles (Under 2.5)",
+        "cat": "GOLES",
+        "prob": 45.2,
+        "justa": 2.21,
+        "cuota_ref": 2.11
+      },
+      {
+        "nombre": "Menos de 3.5 Goles (Under 3.5)",
+        "cat": "GOLES",
+        "prob": 67.5,
+        "justa": 1.48,
+        "cuota_ref": 1.42
+      },
+      {
+        "nombre": "Ambos Equipos Anotan (Sí)",
+        "cat": "BTTS",
+        "prob": 58.1,
+        "justa": 1.72,
+        "cuota_ref": 1.77
+      },
+      {
+        "nombre": "Menos de 10.5 Córners (Media: 9.1)",
+        "cat": "CORNERS",
+        "prob": 55.0,
+        "justa": 1.82,
+        "cuota_ref": 1.62
+      },
+      {
+        "nombre": "Más de 9.5 Córners (Media: 9.1)",
+        "cat": "CORNERS",
+        "prob": 40.0,
+        "justa": 2.5,
+        "cuota_ref": 1.66
+      },
+      {
+        "nombre": "Menos de 9.5 Tiros al Arco (Media: 8.8)",
+        "cat": "TIROS AL ARCO",
+        "prob": 54.0,
+        "justa": 1.85,
+        "cuota_ref": 1.64
+      },
+      {
+        "nombre": "Más de 8.5 Tiros al Arco (Media: 8.8)",
+        "cat": "TIROS AL ARCO",
+        "prob": 55.0,
+        "justa": 1.82,
+        "cuota_ref": 1.68
+      }
+    ]
+  },
+  {
+    "event_id": "401876363",
+    "partido": "AS Monaco vs Nice",
+    "liga": "Ligue 1 Francia",
+    "dia_tag": "MAÑANA · 15:00",
+    "lam_l": 1.82,
+    "lam_v": 1.12,
+    "casa_ref": "Consenso B2B / ESPN",
+    "mercados": [
+      {
+        "nombre": "Gana Local (1)",
+        "cat": "1X2",
+        "prob": 53.8,
+        "justa": 1.86,
+        "cuota_ref": 1.77
+      },
+      {
+        "nombre": "Gana Visita (2)",
+        "cat": "1X2",
+        "prob": 23.2,
+        "justa": 4.31,
+        "cuota_ref": 4.11
+      },
+      {
+        "nombre": "Local o Empate (1X)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 76.8,
+        "justa": 1.3,
+        "cuota_ref": 1.24
+      },
+      {
+        "nombre": "Visita o Empate (X2)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 46.2,
+        "justa": 2.16,
+        "cuota_ref": 2.05
+      },
+      {
+        "nombre": "Más de 1.5 Goles (Over 1.5)",
+        "cat": "GOLES",
+        "prob": 79.1,
+        "justa": 1.26,
+        "cuota_ref": 1.22
+      },
+      {
+        "nombre": "Más de 2.5 Goles (Over 2.5)",
+        "cat": "GOLES",
+        "prob": 56.3,
+        "justa": 1.78,
+        "cuota_ref": 1.69
+      },
+      {
+        "nombre": "Menos de 2.5 Goles (Under 2.5)",
+        "cat": "GOLES",
+        "prob": 43.7,
+        "justa": 2.29,
+        "cuota_ref": 2.18
+      },
+      {
+        "nombre": "Menos de 3.5 Goles (Under 3.5)",
+        "cat": "GOLES",
+        "prob": 66.1,
+        "justa": 1.51,
+        "cuota_ref": 1.45
+      },
+      {
+        "nombre": "Ambos Equipos Anotan (Sí)",
+        "cat": "BTTS",
+        "prob": 56.4,
+        "justa": 1.77,
+        "cuota_ref": 1.83
+      },
+      {
+        "nombre": "Menos de 10.5 Córners (Media: 10.0)",
+        "cat": "CORNERS",
+        "prob": 42.0,
+        "justa": 2.38,
+        "cuota_ref": 1.62
+      },
+      {
+        "nombre": "Más de 9.5 Córners (Media: 10.0)",
+        "cat": "CORNERS",
+        "prob": 54.0,
+        "justa": 1.85,
+        "cuota_ref": 1.66
+      },
+      {
+        "nombre": "Menos de 9.5 Tiros al Arco (Media: 8.9)",
+        "cat": "TIROS AL ARCO",
+        "prob": 42.0,
+        "justa": 2.38,
+        "cuota_ref": 1.64
+      },
+      {
+        "nombre": "Más de 8.5 Tiros al Arco (Media: 8.9)",
+        "cat": "TIROS AL ARCO",
+        "prob": 55.0,
+        "justa": 1.82,
+        "cuota_ref": 1.68
+      }
+    ]
+  },
+  {
+    "event_id": "401876364",
+    "partido": "Lorient vs AJ Auxerre",
+    "liga": "Ligue 1 Francia",
+    "dia_tag": "MAÑANA · 15:00",
+    "lam_l": 1.44,
+    "lam_v": 1.16,
+    "casa_ref": "Consenso B2B / ESPN",
+    "mercados": [
+      {
+        "nombre": "Gana Local (1)",
+        "cat": "1X2",
+        "prob": 43.5,
+        "justa": 2.3,
+        "cuota_ref": 2.19
+      },
+      {
+        "nombre": "Gana Visita (2)",
+        "cat": "1X2",
+        "prob": 30.5,
+        "justa": 3.28,
+        "cuota_ref": 3.12
+      },
+      {
+        "nombre": "Local o Empate (1X)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 69.5,
+        "justa": 1.44,
+        "cuota_ref": 1.37
+      },
+      {
+        "nombre": "Visita o Empate (X2)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 56.5,
+        "justa": 1.77,
+        "cuota_ref": 1.68
+      },
+      {
+        "nombre": "Más de 1.5 Goles (Over 1.5)",
+        "cat": "GOLES",
+        "prob": 73.3,
+        "justa": 1.36,
+        "cuota_ref": 1.31
+      },
+      {
+        "nombre": "Más de 2.5 Goles (Over 2.5)",
+        "cat": "GOLES",
+        "prob": 48.3,
+        "justa": 2.07,
+        "cuota_ref": 1.97
+      },
+      {
+        "nombre": "Menos de 2.5 Goles (Under 2.5)",
+        "cat": "GOLES",
+        "prob": 51.7,
+        "justa": 1.93,
+        "cuota_ref": 1.84
+      },
+      {
+        "nombre": "Menos de 3.5 Goles (Under 3.5)",
+        "cat": "GOLES",
+        "prob": 73.5,
+        "justa": 1.36,
+        "cuota_ref": 1.31
+      },
+      {
+        "nombre": "Ambos Equipos Anotan (Sí)",
+        "cat": "BTTS",
+        "prob": 52.5,
+        "justa": 1.9,
+        "cuota_ref": 1.96
+      },
+      {
+        "nombre": "Menos de 10.5 Córners (Media: 9.5)",
+        "cat": "CORNERS",
+        "prob": 55.0,
+        "justa": 1.82,
+        "cuota_ref": 1.62
+      },
+      {
+        "nombre": "Más de 9.5 Córners (Media: 9.5)",
+        "cat": "CORNERS",
+        "prob": 40.0,
+        "justa": 2.5,
+        "cuota_ref": 1.66
+      },
+      {
+        "nombre": "Menos de 9.5 Tiros al Arco (Media: 8.0)",
+        "cat": "TIROS AL ARCO",
+        "prob": 54.0,
+        "justa": 1.85,
+        "cuota_ref": 1.64
+      },
+      {
+        "nombre": "Más de 8.5 Tiros al Arco (Media: 8.0)",
+        "cat": "TIROS AL ARCO",
+        "prob": 42.0,
+        "justa": 2.38,
+        "cuota_ref": 1.68
+      }
+    ]
+  },
+  {
+    "event_id": "401876361",
+    "partido": "Toulouse vs Angers",
+    "liga": "Ligue 1 Francia",
+    "dia_tag": "MAÑANA · 15:00",
+    "lam_l": 1.55,
+    "lam_v": 1.04,
+    "casa_ref": "Consenso B2B / ESPN",
+    "mercados": [
+      {
+        "nombre": "Gana Local (1)",
+        "cat": "1X2",
+        "prob": 49.0,
+        "justa": 2.04,
+        "cuota_ref": 1.94
+      },
+      {
+        "nombre": "Gana Visita (2)",
+        "cat": "1X2",
+        "prob": 25.6,
+        "justa": 3.91,
+        "cuota_ref": 3.72
+      },
+      {
+        "nombre": "Local o Empate (1X)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 74.4,
+        "justa": 1.34,
+        "cuota_ref": 1.27
+      },
+      {
+        "nombre": "Visita o Empate (X2)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 51.0,
+        "justa": 1.96,
+        "cuota_ref": 1.86
+      },
+      {
+        "nombre": "Más de 1.5 Goles (Over 1.5)",
+        "cat": "GOLES",
+        "prob": 73.2,
+        "justa": 1.37,
+        "cuota_ref": 1.31
+      },
+      {
+        "nombre": "Más de 2.5 Goles (Over 2.5)",
+        "cat": "GOLES",
+        "prob": 48.1,
+        "justa": 2.08,
+        "cuota_ref": 1.98
+      },
+      {
+        "nombre": "Menos de 2.5 Goles (Under 2.5)",
+        "cat": "GOLES",
+        "prob": 51.9,
+        "justa": 1.93,
+        "cuota_ref": 1.83
+      },
+      {
+        "nombre": "Menos de 3.5 Goles (Under 3.5)",
+        "cat": "GOLES",
+        "prob": 73.7,
+        "justa": 1.36,
+        "cuota_ref": 1.31
+      },
+      {
+        "nombre": "Ambos Equipos Anotan (Sí)",
+        "cat": "BTTS",
+        "prob": 51.1,
+        "justa": 1.96,
+        "cuota_ref": 2.02
+      },
+      {
+        "nombre": "Menos de 10.5 Córners (Media: 8.4)",
+        "cat": "CORNERS",
+        "prob": 68.5,
+        "justa": 1.46,
+        "cuota_ref": 1.62
+      },
+      {
+        "nombre": "Más de 9.5 Córners (Media: 8.4)",
+        "cat": "CORNERS",
+        "prob": 40.0,
+        "justa": 2.5,
+        "cuota_ref": 1.66
+      },
+      {
+        "nombre": "Menos de 9.5 Tiros al Arco (Media: 8.8)",
+        "cat": "TIROS AL ARCO",
+        "prob": 54.0,
+        "justa": 1.85,
+        "cuota_ref": 1.64
+      },
+      {
+        "nombre": "Más de 8.5 Tiros al Arco (Media: 8.8)",
+        "cat": "TIROS AL ARCO",
+        "prob": 55.0,
+        "justa": 1.82,
+        "cuota_ref": 1.68
+      }
+    ]
+  },
+  {
+    "event_id": "401876360",
+    "partido": "Troyes vs Stade Rennais",
+    "liga": "Ligue 1 Francia",
+    "dia_tag": "MAÑANA · 15:00",
+    "lam_l": 1.53,
+    "lam_v": 1.15,
+    "casa_ref": "Consenso B2B / ESPN",
+    "mercados": [
+      {
+        "nombre": "Gana Local (1)",
+        "cat": "1X2",
+        "prob": 46.0,
+        "justa": 2.18,
+        "cuota_ref": 2.07
+      },
+      {
+        "nombre": "Gana Visita (2)",
+        "cat": "1X2",
+        "prob": 28.6,
+        "justa": 3.5,
+        "cuota_ref": 3.33
+      },
+      {
+        "nombre": "Local o Empate (1X)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 71.4,
+        "justa": 1.4,
+        "cuota_ref": 1.33
+      },
+      {
+        "nombre": "Visita o Empate (X2)",
+        "cat": "DOBLE OPORTUNIDAD",
+        "prob": 54.0,
+        "justa": 1.85,
+        "cuota_ref": 1.75
+      },
+      {
+        "nombre": "Más de 1.5 Goles (Over 1.5)",
+        "cat": "GOLES",
+        "prob": 74.8,
+        "justa": 1.34,
+        "cuota_ref": 1.28
+      },
+      {
+        "nombre": "Más de 2.5 Goles (Over 2.5)",
+        "cat": "GOLES",
+        "prob": 50.2,
+        "justa": 1.99,
+        "cuota_ref": 1.9
+      },
+      {
+        "nombre": "Menos de 2.5 Goles (Under 2.5)",
+        "cat": "GOLES",
+        "prob": 49.8,
+        "justa": 2.01,
+        "cuota_ref": 1.91
+      },
+      {
+        "nombre": "Menos de 3.5 Goles (Under 3.5)",
+        "cat": "GOLES",
+        "prob": 71.7,
+        "justa": 1.39,
+        "cuota_ref": 1.34
+      },
+      {
+        "nombre": "Ambos Equipos Anotan (Sí)",
+        "cat": "BTTS",
+        "prob": 53.7,
+        "justa": 1.86,
+        "cuota_ref": 1.92
       }
     ]
   }

@@ -8,6 +8,30 @@
   "racha": "4W 🔥",
   "historial": [
     {
+      "event_id": "401876361",
+      "fecha": "2027-01-01",
+      "partido": "Toulouse vs Angers",
+      "liga": "Ligue 1 Francia",
+      "mercado": "Menos de 10.5 Córners",
+      "cuota": 1.62,
+      "stake": 3.54,
+      "estado": "PENDIENTE",
+      "resultado_final": "-",
+      "profit": 0.0
+    },
+    {
+      "event_id": "401875014",
+      "fecha": "2027-01-01",
+      "partido": "Fiorentina vs Lazio",
+      "liga": "Serie A Italia",
+      "mercado": "Menos de 10.5 Córners",
+      "cuota": 1.62,
+      "stake": 3.54,
+      "estado": "PENDIENTE",
+      "resultado_final": "-",
+      "profit": 0.0
+    },
+    {
       "event_id": "401879191",
       "fecha": "2026-12-29",
       "partido": "Fulham vs Arsenal",
@@ -1050,34 +1074,6 @@
       "estado": "GANADO",
       "marcador_final": "0-1 (Final · 7 SOT)",
       "profit": 2.8,
-      "version": "Pro2.1-Multi"
-    },
-    {
-      "event_id": "401841647",
-      "clave_partido": "sarmie_rosari",
-      "liga": "Liga Argentina",
-      "partido": "Sarmiento (Junín) vs Rosario Central",
-      "mercado": "Empate no Válido (Visita) - Rosario Central",
-      "cuota": 1.66,
-      "stake": 5.0,
-      "tier": "TIER S",
-      "estado": "GANADO",
-      "marcador_final": "1-2 (Final)",
-      "profit": 3.3,
-      "version": "Pro2.1-Multi"
-    },
-    {
-      "event_id": "401841646",
-      "clave_partido": "velez _san lo",
-      "liga": "Liga Argentina",
-      "partido": "Vélez Sarsfield vs San Lorenzo",
-      "mercado": "Empate no Válido (Local) - Vélez Sarsfield",
-      "cuota": 1.63,
-      "stake": 5.0,
-      "tier": "TIER S",
-      "estado": "PENDIENTE",
-      "marcador_final": "31/10 · 17:15",
-      "profit": 0.0,
       "version": "Pro2.1-Multi"
     }
   ]

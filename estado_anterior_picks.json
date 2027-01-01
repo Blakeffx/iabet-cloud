@@ -1,1 +1,26 @@
-{}
+{
+  "401875014": {
+    "partido": "Fiorentina vs Lazio",
+    "liga": "Serie A Italia",
+    "dia_tag": "MAÑANA · 09:00",
+    "mercado": "Menos de 10.5 Córners",
+    "cuota": 1.62,
+    "prob_real": 68.5,
+    "edge": 6.8,
+    "stake_pct": 3.54,
+    "tier_label": "💎 TIER S (Fija Blindada)",
+    "timestamp": "2027-01-01 09:05"
+  },
+  "401876361": {
+    "partido": "Toulouse vs Angers",
+    "liga": "Ligue 1 Francia",
+    "dia_tag": "MAÑANA · 15:00",
+    "mercado": "Menos de 10.5 Córners",
+    "cuota": 1.62,
+    "prob_real": 68.5,
+    "edge": 6.8,
+    "stake_pct": 3.54,
+    "tier_label": "💎 TIER S (Fija Blindada)",
+    "timestamp": "2027-01-01 09:05"
+  }
+}
