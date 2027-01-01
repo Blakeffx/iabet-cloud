@@ -20,7 +20,7 @@
         "cat": "1X2",
         "prob": 32.9,
         "justa": 3.04,
-        "cuota_ref": 2.89
+        "cuota_ref": 2.9
       },
       {
         "nombre": "Local o Empate (1X)",
@@ -39,37 +39,37 @@
       {
         "nombre": "Más de 1.5 Goles (Over 1.5)",
         "cat": "GOLES",
-        "prob": 75.1,
+        "prob": 75.2,
         "justa": 1.33,
         "cuota_ref": 1.28
       },
       {
         "nombre": "Más de 2.5 Goles (Over 2.5)",
         "cat": "GOLES",
-        "prob": 50.7,
-        "justa": 1.97,
-        "cuota_ref": 1.88
+        "prob": 50.9,
+        "justa": 1.96,
+        "cuota_ref": 1.87
       },
       {
         "nombre": "Menos de 2.5 Goles (Under 2.5)",
         "cat": "GOLES",
-        "prob": 49.3,
-        "justa": 2.03,
-        "cuota_ref": 1.93
+        "prob": 49.1,
+        "justa": 2.04,
+        "cuota_ref": 1.94
       },
       {
         "nombre": "Menos de 3.5 Goles (Under 3.5)",
         "cat": "GOLES",
-        "prob": 71.4,
-        "justa": 1.4,
+        "prob": 71.1,
+        "justa": 1.41,
         "cuota_ref": 1.35
       },
       {
         "nombre": "Ambos Equipos Anotan (Sí)",
         "cat": "BTTS",
-        "prob": 54.7,
-        "justa": 1.83,
-        "cuota_ref": 1.89
+        "prob": 54.8,
+        "justa": 1.82,
+        "cuota_ref": 1.88
       },
       {
         "nombre": "Menos de 10.5 Córners (Media: 10.2)",
