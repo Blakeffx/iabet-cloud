@@ -1,26 +1,50 @@
 {
-  "401876361": {
-    "partido": "Toulouse vs Angers",
-    "liga": "Ligue 1 Francia",
-    "dia_tag": "MAÑANA · 15:00",
+  "401875014": {
+    "partido": "Fiorentina vs Lazio",
+    "liga": "Serie A Italia",
+    "dia_tag": "HOY · 09:00",
     "mercado": "Menos de 10.5 Córners",
     "cuota": 1.62,
     "prob_real": 68.5,
     "edge": 6.8,
     "stake_pct": 3.54,
     "tier_label": "💎 TIER S (Fija Blindada)",
-    "timestamp": "2027-01-01 21:19"
+    "timestamp": "2027-01-02 05:57"
   },
-  "401875057": {
-    "partido": "Cagliari vs Genoa",
+  "401874830": {
+    "partido": "Como vs Lecce",
     "liga": "Serie A Italia",
-    "dia_tag": "MAÑANA · 06:30",
+    "dia_tag": "MAÑANA · 09:00",
+    "mercado": "Menos de 10.5 Córners",
+    "cuota": 1.62,
+    "prob_real": 68.5,
+    "edge": 6.8,
+    "stake_pct": 3.54,
+    "tier_label": "💎 TIER S (Fija Blindada)",
+    "timestamp": "2027-01-02 05:57"
+  },
+  "401876361": {
+    "partido": "Toulouse vs Angers",
+    "liga": "Ligue 1 Francia",
+    "dia_tag": "HOY · 15:00",
+    "mercado": "Menos de 10.5 Córners",
+    "cuota": 1.62,
+    "prob_real": 68.5,
+    "edge": 6.8,
+    "stake_pct": 3.54,
+    "tier_label": "💎 TIER S (Fija Blindada)",
+    "timestamp": "2027-01-02 05:57"
+  },
+  "401875020": {
+    "partido": "Parma vs Napoli",
+    "liga": "Serie A Italia",
+    "dia_tag": "MAÑANA · 12:00",
     "mercado": "Menos de 9.5 Tiros al Arco",
     "cuota": 1.64,
     "prob_real": 67.5,
     "edge": 6.5,
     "stake_pct": 3.34,
     "tier_label": "💎 TIER S (Fija Blindada)",
-    "timestamp": "2027-01-01 21:19"
+    "timestamp": "2027-01-02 05:57"
   }
 }

@@ -1,12 +1,36 @@
 {
   "bankroll_inicial": 100.0,
-  "bankroll_actual": 120.75,
-  "ganados": 51,
+  "bankroll_actual": 117.95,
+  "ganados": 50,
   "perdidos": 24,
-  "win_rate": 68.0,
-  "roi": 7.8,
+  "win_rate": 67.6,
+  "roi": 6.9,
   "racha": "4W 🔥",
   "historial": [
+    {
+      "event_id": "401875020",
+      "fecha": "2027-01-02",
+      "partido": "Parma vs Napoli",
+      "liga": "Serie A Italia",
+      "mercado": "Menos de 9.5 Tiros al Arco",
+      "cuota": 1.64,
+      "stake": 3.34,
+      "estado": "PENDIENTE",
+      "resultado_final": "-",
+      "profit": 0.0
+    },
+    {
+      "event_id": "401874830",
+      "fecha": "2027-01-02",
+      "partido": "Como vs Lecce",
+      "liga": "Serie A Italia",
+      "mercado": "Menos de 10.5 Córners",
+      "cuota": 1.62,
+      "stake": 3.54,
+      "estado": "PENDIENTE",
+      "resultado_final": "-",
+      "profit": 0.0
+    },
     {
       "event_id": "401875057",
       "fecha": "2027-01-01",
@@ -1043,35 +1067,6 @@
       "estado": "GANADO",
       "marcador_final": "0-1 (Final · 11 Córners)",
       "profit": 2.7,
-      "version": "Pro2.1-Multi"
-    },
-    {
-      "event_id": "401882822",
-      "clave_partido": "barcel_alaves",
-      "liga": "LaLiga",
-      "partido": "Barcelona vs Alavés",
-      "mercado": "Más de 8.5 Tiros al Arco",
-      "cuota": 1.56,
-      "stake": 5.0,
-      "tier": "TIER S",
-      "estado": "GANADO",
-      "marcador_final": "31/10 · 15:00",
-      "profit": 2.8,
-      "version": "Pro2.1-Multi",
-      "resultado_final": "6-1"
-    },
-    {
-      "event_id": "401876420",
-      "clave_partido": "lille_lens",
-      "liga": "Ligue 1",
-      "partido": "Lille vs Lens",
-      "mercado": "Menos de 26.5 Faltas Totales",
-      "cuota": 1.56,
-      "stake": 5.0,
-      "tier": "TIER S",
-      "estado": "GANADO",
-      "marcador_final": "1-0 (Final · 21 Faltas)",
-      "profit": 2.8,
       "version": "Pro2.1-Multi"
     }
   ]
