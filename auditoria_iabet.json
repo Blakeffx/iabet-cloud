@@ -8,6 +8,18 @@
   "racha": "4W 🔥",
   "historial": [
     {
+      "event_id": "401875057",
+      "fecha": "2027-01-01",
+      "partido": "Cagliari vs Genoa",
+      "liga": "Serie A Italia",
+      "mercado": "Menos de 9.5 Tiros al Arco",
+      "cuota": 1.64,
+      "stake": 3.34,
+      "estado": "PENDIENTE",
+      "resultado_final": "-",
+      "profit": 0.0
+    },
+    {
       "event_id": "401876361",
       "fecha": "2027-01-01",
       "partido": "Toulouse vs Angers",
@@ -1059,20 +1071,6 @@
       "tier": "TIER S",
       "estado": "GANADO",
       "marcador_final": "1-0 (Final · 21 Faltas)",
-      "profit": 2.8,
-      "version": "Pro2.1-Multi"
-    },
-    {
-      "event_id": "401882817",
-      "clave_partido": "villar_espano",
-      "liga": "LaLiga",
-      "partido": "Villarreal vs Espanyol",
-      "mercado": "Menos de 10.5 Tiros al Arco",
-      "cuota": 1.56,
-      "stake": 5.0,
-      "tier": "TIER S",
-      "estado": "GANADO",
-      "marcador_final": "0-1 (Final · 7 SOT)",
       "profit": 2.8,
       "version": "Pro2.1-Multi"
     }
